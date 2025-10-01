@@ -1,0 +1,32 @@
+Climate Change and Ocean Acidification: A Growing Concern
+
+Abstract:
+This study examines the relationship between atmospheric CO2 levels and ocean acidification over the past century. Our findings indicate that increased carbon dioxide emissions have led to measurable changes in ocean chemistry, with significant implications for marine ecosystems.
+
+Introduction:
+The world's oceans act as a major carbon sink, absorbing approximately 30% of anthropogenic CO2 emissions. While this helps mitigate atmospheric warming, it comes at a cost: ocean acidification. When CO2 dissolves in seawater, it forms carbonic acid, lowering the pH of ocean water. This process has accelerated dramatically since the Industrial Revolution.
+
+Methods:
+We analyzed ocean pH data from 45 monitoring stations across the Pacific, Atlantic, and Indian Oceans spanning the years 1950-2024. Water samples were collected at various depths and analyzed using standardized spectrometry techniques. Statistical analysis was performed using regression models to identify trends and correlations.
+
+Results:
+Our data shows a clear trend of decreasing ocean pH over the study period:
+
+Decade       Average pH    CO2 (ppm)    Change
+1950s        8.15          310          baseline
+1970s        8.12          330          -0.03
+1990s        8.08          355          -0.04
+2010s        8.02          395          -0.06
+2020s        7.98          420          -0.04
+
+The rate of acidification has accelerated in recent decades, correlating strongly with atmospheric CO2 concentrations (r = -0.94, p < 0.001). Surface waters show greater pH changes than deeper waters, consistent with gas exchange models.
+
+Discussion:
+The observed pH decline of 0.17 units since the 1950s represents a 30% increase in acidity. This change threatens calcifying organisms such as corals, mollusks, and certain plankton species that form the base of marine food webs. Ecosystem impacts are already observable in coral reef systems and shellfish populations.
+
+The acidification trend shows no signs of slowing. Under current emission scenarios, ocean pH could drop by an additional 0.3-0.4 units by 2100, entering conditions not seen in millions of years.
+
+Conclusion:
+Ocean acidification represents a critical threat to marine biodiversity and ecosystem services. Urgent action to reduce CO2 emissions is necessary to prevent irreversible damage to ocean chemistry and marine life. Further research is needed to understand adaptation mechanisms and develop mitigation strategies.
+
+This research was supported by the National Science Foundation and the Ocean Conservation Institute.

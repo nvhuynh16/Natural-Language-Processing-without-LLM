@@ -1,0 +1,5798 @@
+
+--- Page 1 ---
+Wal
+
+aw Range
+—_ Conganders = be
+“a7 Council wa
+
+JOINT RANGE INSTRUMENTATION
+ACCURACY IMPROVEMENT GROUP
+
+DOCUMENT 753-95
+
+USING SATELLITES FOR RADAR
+PERFORMANCE MONITORING AND CALIBRATION
+
+WHITE SANDS MISSILE RANGE
+KWAJALEIN MISSILE RANGE
+YUMA PROVING GROUND
+DUGWAY PROVING GROUND
+COMBAT SYSTEMS TEST ACTIVITY
+
+ATLANTIC FLEET WEAPONS TRAINING FACILITY
+NAVAL AIR WARFARE CENTER WEAPONS DIVISION
+NAVAL AIR WARFARE CENTER AIRCRAFT DIVISION
+
+NAVAL UNDERSEA WARFARE CENTER DIVISION, NEWPORT
+PACIFIC MISSILE RANGE FACILITY
+
+30TH SPACE WING
+45TH SPACE WING
+AIR FORCE FLIGHT TEST CENTER
+AIR FORCE DEVELOPMENT TEST CENTER
+AIR FORCE WEAPONS AND TACTICS CENTER
+. SPACE AND MISSILE SYSTEMS CENTER,
+SPACE TEST AND EXPERIMENTATION PROGRAM OFFICE
+ARNOLD ENGINEERING DEVELOPMENT CENTER
+
+DISTRIBUTION A: APPROVED FOR PUBLIC RELEASE;
+DISTRIBUTION IS UNLIMITED
+
+
+--- Page 2 ---
+DOCUMENT 753-95
+
+USING SATELLITES FOR RADAR
+PERFORMANCE MONITORING AND CALIBRATION
+
+MARCH 1995
+
+Prepared by
+
+JOINT RANGE INSTRUMENTATION ACCURACY
+IMPROVEMENT GROUP
+RANGE COMMANDERS COUNCIL
+
+Published by
+
+Secretariat
+Range Commanders Council
+U.S. Army White Sands Missile Range,
+New Mexico 88002-5110
+
+
+--- Page 3 ---
+TABLE OF CONTENTS
+
+Page
+
+Acronyms and Initialisimg..................csscccsscsssssessscssseserscesscssesssssversesesensorseseoearee vi
+Introd uction..........scssscsssscssecssssscscercceneasscsesssscvsvessanessvenconsaseresscsnsesosusorsessnesecaeese 1
+Radar Calibration and Performance Monitoring Definitiona................. 1
+Radar Calibration...........sssssssscssssnssssssssencosssseseseevensesesensouseasecasorscarocassceceres 1
+Radar Performance MOonitoring..........cccscsscssscscssesssecssscsesscsrecsnssacasacassceceres 2
+Historical Back grounnd.............ccccsccscssesssscsssosossesscssssscssocsnsrecaresscasetarscecenerseerese 3
+5
+
+5
+
+6
+
+6
+
+Methods Advantages and Disadvantages..........:.cccscccesssssecscsscscrseessconsnenesees 7
+The BET Method...........ccsscsossssasesssoees sotscesssestonracensencaseaeusroesseattecosessesseeres vi
+ORACLEVORCA Method.........scccccsssarecscscessosseatsaresesenssuesesesescaserseusversecaeasecs 7
+
+The Ephemeris Method...........cccscsscscsssescssesssetecsscsscsssessassessecsousectcssesesensare 8
+Benefits Derived by Using Satellites............cscssccscsssscssesssccsssssseresereccossserseses 9
+Doppler Range-Rate Systems Acceleration Dependent Error........css+s0-+ 10
+Problems in the FPQ-6 RECS Upgrade......c.csssssssserees we 11
+
+The Nth Time Around Range Problem at Kokee Park.... seve 11
+
+A Doppler System Problem at the MPS-36..........sccccsssssscsecssesssssesvecesessees 11
+
+Data Time Tag Error Detection............cscssscsssssssssccsssessnsececesesnnocsesneosacores 12
+Other Advangtages Offered by Satellite Tracking...........ccccccccssssssesescerseee 12
+Practical Considerations for Radar Calibration............cccccssssssssesescesseees 12
+Scheduling and Pass Selection...... 12
+NORAD 2 LINE Element Set.... 13
+Preliminary Pass Predictions...... 13
+Tracking Considerations........... 17
+Considerations During Analysis 18
+
+
+
+--- Page 4 ---
+TABLE OF CONTENTS (CONT'D)
+
+Page
+Appendixes
+A Single Revolution ORACLE Accuracy......scssccccscssecsesecsesssssscesenssens A-1
+B Radar Systems Errors Detected by Tracking Satellites................ B-1
+LIST OF FIGURES AND TABLES
+List of Figures
+
+1 Rev 07024/T1202/Ephemeria........sscscssscsssasoerssnsenseacsscensteseeseasseacens 19
+2 Rev 07024/T1202/Ephemeriz...... re Al)
+3 Rev 07024/T1202/Ephemeris.......sscscccsosscescesssesensencsassersanenseassnsvonsene 21
+4 Rev 07024/T1202/Ephemeris.........scscssssacecccsscscsscsessasenrsnrsarsancensensene 22
+5 Rev 07024/T1202/Ephemeri...........ccassscssesvensesscsssascnssessecossveusenevens 23
+B-1 Normal Range Data for FPQ-G.......sssescsssesescsessessentenesssansesseesensens B-11
+B-2 Normal Azimuth Data for FPQ-6............scccssonsessosressessncsessssucesesens B-12
+B-3 Normal Elevation Data for FPQ-6..........scssscsccsssesesscsssscsssesssersceees B-13
+B-4 Normal Range Rate Data for FPQ-6...... . Bele
+B-5 Azimuth Misalignment Error (FPS-16).....cssssssscscsssessecensssseconeneres B-15
+B-5A Azimuth Misalignment Error (EPS-16).......sscesscssccssessssesseetorsessces B-16
+B-6 Droop Error at FPQ-6.......... sancsseesansanceansnecesensenssnaeusessensveccancesneereccace B-17
+B-6A Droop Error at FPQ-G......csscsscscsssecrscrscesererccesssseueesscsssseerseseassoecese B-18
+B-7 Velocity Sensitive Range Rate Error (MPS-36)... — B-19
+B-8 Doppler Design Error (HAIR)...ssssesessscssessersessessessctscsseascesesseteneenes B-20
+B-9 Angle System Oscillation (MPS-36) Azimuth............:s:ccssscceseeese B-21
+B-9A4 Angle System Oscillation (4PS-36) Elevation. B-22
+B-10 Intermittent Azimuth Bits (TPQ-18)....... . B-23
+B-10A Intermittent Azimuth Bits (TPQ-18).......ccssccsssssssesssseesssssserssntense B-24
+B-10B Intermittent Azimuth Bits (TPQ-18)......ssercssessscssseessseseseestecnenene B-25
+B-11 Digital System Error (FPS-16)....ccsscsssssscsersssesencterssesesssecesseeeeseee B-26
+B-11A4 Digital System Error (HATR)...c.+ssessscsersssseessensersessenversesrsersesreenense B-27
+B-11B Digital System Error (TPQ-18).......sscsccscsscsscsserseseesosscessesnensecatsaees B-28
+B-12 Range Error Caused by Tuning (Kokee Park FPS-16).. B-29
+B-13 Azimuth Misalignment Error (Hill AFB MPS-36)..... .. B-30
+B-13A Azimuth Misalignment Error (Hill AFB MPS-36)............sccscssees B-31
+B-14 Unusually Large Droop Error (Hill AFB MPS-36).......csscccceereere B-32
+B-14A Unusually Large Droop Error (Hill AFB MPS-36).........0ccccsseseee B-33
+
+B-15 Range Problem & Encoder Nonlinearity (Ft Huachuca FPS-16).. B-34
+B-15A Range Problem & Encoder Nonlinearity (Ft Huachuca FPS-16).. B-35
+B-16 Range Problem & Encoder Nonlinearity (Ft Huachuca FPS-16).. B-36
+B-17 Example of Errors Produced by Oracle Software... os
+
+B-17A Example of Errors Produced by Oracle Software.
+
+iv
+
+
+
+--- Page 5 ---
+TABLE OF CONTENTS (CONT’D)
+
+Page
+
+List of Figures (Cont'd)
+B-18 Survey Errors Detected by Satellite Trackk...........csccsscessesesssssereeess B-39
+B-18A Survey Errors Detected by Satellite Track...........cccssscsscssssssceassees B-40
+B-19 Range Machine Problem (Point Mugu FPS-16)...........csccssssserssesees B-41
+B-19A Range Machine Problem (Point Mugu FPS-16)........c.ccsssscssssseseres B-42
+
+B-20 Timing Problems Identified After Modification (FPQ-6)...........:00 B-43
+
+B-20A Timing Problems Identified After Modification (FPQ-6)..............- B-44
+B-21 Nth Time Range Problem (Kokee Park FPS-16)......... . B45
+B-22 Range Rate Problem After DLM (TPQ-18).........sssscssssrsssssssessoonses B-46
+B-23 Side Lobe Detection Software Not Used (FPQ-14)........c:s:scsssssssesee B-47
+
+B-23A Side Lobe Detection Software Not Used (FPQ-14)........sccsssssscssense B-48
+List of Tables
+A-1 Oracle/RPM Comparison for Hair Radat........cccsscccssssssscsecscssseeeees A-4
+A-2  Oracle/RPM Differences.............ccssseseesees wee ASB
+A-3 Oracle/RPM Comparison for FPS-16 #1.........csccssccsscsssssesensscesseseens A-6
+A-4 Oracle/RPM Comparison for FPS-16 #2...........scssccsssssssssssssoressneeres A-T
+A-5 Oracle/RPM Comparison for FPQ-6 Rada..........sccsscssssssssersscssesees A-8
+A-6 Oracle/RPM Comparison for MPS-36 Radar... seceeencenees A-9
+A-7 Oracle/RPM Comparison for FPQ-14 Radar...........cscsssssesssssceseeees A-10
+
+
+--- Page 6 ---
+AMIS
+AOS
+ARCS
+AZERO
+BET
+CSP
+DLM
+DMA
+DOD
+DOE
+DVES
+EBIAS
+ECEF
+ETR
+HAIR
+KMR
+LOS
+MIPIR
+MOTR
+NASA
+NAVSOC
+NITE
+NSWC
+ODC
+PCA
+PMR
+PRE
+RADCAL
+RAE
+Rdot
+RECS
+REDS
+RF
+RPM
+RV
+SNR
+TRAM
+WTR
+
+ACRONYMS AND INITIALISMS
+
+azimuth misalignment
+
+Acquisition of Signal
+
+Advanced Radar Calibration System
+azimuth encoder bias
+
+Best Estimate of Trajectory
+
+Coherent Signal Processor
+
+Depot Level Maintenance
+
+Defense Mapping Agency
+
+Department of Defense
+
+Department of Energy
+
+Doppler Velocity Extraction Subsystem
+elevation bias errors
+
+earth-centered, earth-fixed
+
+Eastern Test Range
+
+High Accuracy Instrumentation Radar
+Kwajalein Missile Range
+
+Los of Signal
+
+Missile Precision Instrumentation Radar
+Multiple Object Tracking Radar
+National Aeronautics and Space Administration
+Navy Satellite Operations Center
+N-Interval Trajectory Estimation
+Naval Surface Warfare Center
+
+Optical Data Corrector
+
+point of closest approach
+
+Pacific Missile Range
+
+Pulse Repetition Frequency
+
+calibration satellite
+
+radar range, azimuth, elevation
+
+range rate
+
+Radar Embedded Computer System
+Radar Error Detection System
+
+radio frequency
+
+Radar Performance Monitoring
+
+reentry vehicle
+
+signal-to-noise ratio
+
+Trajectory Reconstruction and Analysis Method
+Western Test Range
+
+
+--- Page 7 ---
+Introduction
+
+This document describes the process by which satellites may be used to
+calibrate and to maintain the performance of metric tracking radar systems.
+Historical background is included to show why an aggressive radar performance
+monitoring program became necessary. Various methods are outlined and the
+advantages of these methods are compared. Practical information is provided to
+assist in planning and in tracking calibration satellites. Examples of test results
+are provided to assist the analyst in recognizing errors in data peculiar to metric
+tracking radars. The examples also illustrate the benefits derived by using an
+orbiting vehicle for radar performance monitoring, particularly a satellite
+instrumented with a transponder. Although the methods described have been
+applied to C-band systems, the principles should be applicable to other tracking
+radars.
+
+While it may seem unnecessary for a test range to compensate for "small
+errors” in radar data because of local accuracy requirements, it is quite likely that
+extreme errors will be discovered by tracking satellites. These errors may degrade
+metric data to the point where it is unusable. A review of some errors observed at
+other test ranges (shown in appendix B) is recommended.
+
+Radar Calibration and Performance Monitoring Definitions
+
+Radar Calibration
+
+Radar data represent "reality" as corrupted by systematic and random
+measurement errors. For purposes of data analysis, errors in metric
+measurements are usually represented mathematically as a linear combination of
+systematic error terms and a random error component. This mathematical
+representation is referred to as the “system error model." Systematic errors, by
+their nature, are repeatable and predictable; that is, any error can be compensated
+for by application of the system error model, once its form is established and the
+value of the systematic error model coefficient has been determined. Calibration,
+in general, then involves the a priori determination of the systematic error model
+coefficients and the subsequent application of the system error model to predict
+and to evaluate radar data. If it is possible to correct measurements for
+systematic errors through the use of the system error model to the extent that the
+unexplained "residual" deviation from predicted performance is "small" and
+attributable to random causes, then the radar is said to be “in calibration.”
+
+Reduction of observed error magnitudes is the principal way that raw radar
+measurements can be made more accurate, that is, closer to truth. Therefore,
+radar calibration refers to the measurement and reduction of the pedestal,
+antenna, radio frequency (RF) system, and range systematic errors which
+adversely affect the accuracy of radar data. Some of the more important
+systematic errors inherent in the radar system consist of pedestal mislevel,
+
+
+--- Page 8 ---
+antenna droop, RF axis misalignment (antenna feed misalignment or azimuth
+skew), encoder bias, axis nonorthogonality, encoder nonlinearity, range bias,
+range-rate bias, and timing bias. These are the measurable errors. Of course, to
+have fully corrected radar data it is necessary to compensate for other errors such
+as refraction and transit time. These errors, referred to as propagation dependent
+errors, are not associated with the radar hardware and are not identified as part
+of the calibration process.
+
+All radar systematic errors are not measured by tracking satellites. Some
+are estimated using pedestal mounted optical systems which are aligned to the
+mechanical (encoder) axis of the pedestal. The optical system is then used to
+observe the positions of stars, which are used as truth references. Other
+systematic errors are measured with metrological instruments, and still other
+errors (including the most difficult to obtain, namely RF errors) are determined by
+tracking satellites.
+
+As noted previously, since the effect of systematic errors on the data is
+predictable, the data can be corrected for these errors, so they do not appear in the
+final metric data product. Depending on facilities at a particular test range, some
+errors may be corrected at the radar site, so they do not appear in data
+transmitted in real time. Other errors can be corrected by adjustments to the
+hardware. This procedure is often referred to as an alignment. However,
+compensation for most systematic errors is made during post mission processing in
+software using the mathematical radar error model and the error model
+coefficients determined in the calibration process. If the radar is working well
+(that is, functional performance is good) and is well calibrated, the total residual
+systematic error will be small (for example, less than 10 feet in range and less
+than 0.05 mils in angles), and the compensated data provided to users will be very
+accurate.
+
+Radar Performance Monitoring
+
+Performance monitoring refers to the detection of functional performance
+problems or unusually large systematic errors resulting in significant degradation
+of radar data. In most cases, problems in this category result in errors that
+cannot be corrected mathematically and must be eliminated by correction within
+the radar system. In many cases, they appear as “surprises” after modifications
+are made to hardware or software used at the radar site. Resultant problems can
+be so severe that system functional performance is deficient and range safety,
+slaving information, and range user final data products are all adversely affected.
+For example, the radar may not track properly under certain dynamic conditions
+because of a servo subsystem problem. When the system fails to perform
+satisfactorily on a functional level, the data may be degraded to the level where it
+is meaningless to even talk about calibration.
+
+
+
+--- Page 9 ---
+Historical Background
+
+Prior to 1967 most C-band radars were calibrated by using boresight towers.
+Although radar data were being used at many ranges to evaluate performance of
+weapons systems, almost nothing was done by the test ranges to properly measure
+radar accuracy. At some test ranges, the weapons systems developers questioned
+the capability of radar systems to provide accurate performance information.
+
+The concern for accuracy led to independent radar calibration programs
+being established by the Air Force Western Test Range (WTR), Vandenberg Air
+Force Base, California, and by the Navy Pacific Missile Range (PMR), Point Mugu,
+California. In 1968, the Navy initiated their program to improve PMR radar
+accuracy. About this time, the WTR initiated a similar program. The common
+goal was to develop methods to identify, measure, and correct for errors in radar
+systems, and both ranges worked together to achieve these goals. To improve
+radar accuracy, it was necessary to measure several errors which could not be
+measured with boresight towers. Methods to measure these errors were developed
+and tests were conducted using metrology equipment such as mirrors, electronic
+levels, and autocollimators to measure pedestal mislevel, encoder nonlinearity,
+axis orthogonality, and other pedestal related errors. Film cameras were mounted
+on radar pedestals and stars were photographed for periods of several hours to
+measure encoder zero set and optical errors. Afterward RF errors were
+determined by using the film cameras to record the relative position of a light
+while tracking a C-band transponder on an instrumented aircraft. By measuring
+these errors, it was possible to correct radar data post operationally, as part of the
+data reduction process, and deliver a more accurate product to the end user. By
+1971 data from the WTR and PMR were being provided to the user in a corrected
+format. Techniques developed by the these ranges were later shared with other
+test ranges operated by the Department of Defense (DOD), the Department of
+Energy (DOE), and the National Aeronautics and Space Administration (NASA).
+
+In 1972, the Air Force developed the Advanced Radar Calibration System
+(ARCS) at WTR. The ARCS was used to measure all radar errors automatically
+and to provide error model coefficients to be used in data reduction. This system
+made use of a telescope and an Optical Data Corrector (ODC) which was installed
+on each radar. The ARCS was a significant improvement over the previous
+methods, because the data collection and processing was automated. A similar
+system, referred to as Radar Error Detection System (REDS), was later used by
+the Army at Kwajalein Missile Range (KMR). The ARCS was an important tool,
+because much was learned about radar errors and their stability. The ARCS
+made it possible to routinely measure previously difficult errors and provided a
+standard to evaluate the accuracy of test results obtained by tracking
+instrumented satellites. Compared to satellite tracking, ARCS had numerous
+drawbacks. Clear weather was required, scheduling aircraft was difficult, and
+data processing was costly.
+
+
+
+--- Page 10 ---
+While WIR and PMR were developing methods to measure radar errors
+using metrology equipment, the Air Force Eastern Test Range (ETR), Patrick Air
+Force Base, Florida, placed emphasis on the use of satellites for calibration. The
+ORACLE software was developed by ETR and used to evaluate satellite tracking
+data from a single radar. The N-Interval Trajectory Estimation (NITE) program
+was also being used to process data for satellite tracking exercises where raultiple
+radars were employed. During the early years, tracking was limited to radars
+with large antennas (principally Missile Precision Insrumentation Radar (MIPIR)
+class radars), because satellites were not equipped with transponders and the
+quality of data collected by radars with lower leop gain was poor.
+
+Radar calibration was given a real boost with the NASA launch of a
+geodetic satellite, GEOS-B, in 1968. The GEOS-B was equipped with a C-band
+transponder to aid in determining the satellite position. Other goals of this
+launch were
+
+(1) to better determine the accuracy of C-band radar systems,
+(2) to develop refined methods for calibrating systems,
+(3) to improve techniques employed in processing radar data,
+
+(4) to better determine the geodetic location of the C-band radar sites,
+and
+
+(5) to compare and to correlate results obtained from the C-band radars.
+
+The NASA intended to use its C-band radar systems as well as those from
+some participating ranges to track the satellite. Several test ranges participated
+in tracking the transponder and supplying radar data to NASA. Track data was
+used to generate ephemeris information for the satellite by forming a Best
+Estimate of Trajectory (BET). Once the BET was formed, it could be compared
+with radar track data to estimate the accuracy of individual radars.
+
+In 1975, a second geodetic satellite, GEOS-C, was launched. The prime
+mission of GEOS-C was to measure ocean surface and wave heights using a radar
+altimeter. Accurate ephemeris data were required for this goal, and a two-
+frequency Doppler system was carried on board for determining satellite position.
+The satellite was also equipped with two C-band transponders. The Air Force
+developed the Radar Performance Monitoring (RPM) software which used the
+ephemeris data as a standard for comparing radar track data. This ephemeris
+data, provided by the Defense Mapping Agency (DMA), were accurate to better
+than 5 meters. Because WTR had previously equipped several radars with ARCS,
+a large data base consisting of test results was available. The ARCS had already
+proven it could provide excellent results, and those data were used to validate
+results obtained from satellite tracks. In addition to the errors normally
+
+4
+
+
+
+--- Page 11 ---
+measured by ARCS, it became possible, on a routine basis, to measure other errors
+such as elevation and azimuth bias and dynamic lag not previously observable by
+aircraft.
+
+In using the satellite for calibration purposes, the RPM software compared
+radar range, azimuth, elevation (RAE), and range-rate (Rdot) measurements with
+reference standard measurements to the satellite. The comparison is
+accomplished after transforming the ephemeris data into radar coordinates to the
+satellite. Such a technique requires accurate time, position, and velocity
+information. The satellite ephemeris data supplied by DMA became the reference
+standard for radar calibration with the new RPM software. An initial study on
+the use of the satellite for radar calibration was completed within 6 months. The
+study showed that a single radar could be accurately calibrated using satellites,
+provided accurate ephemeris (position and velocity) derived from Doppler
+information was available. The software used for processing track data from
+GEOS-C was later provided to several other ranges.
+
+The GEOS-C was used for radar calibration and performance monitoring
+until 1985 when GEOSAT, which was equipped with Doppler transmitters for
+accurate orbit determination, was launched. The prime mission of GEOSAT, like
+GEOS-C, was to determine ocean heights. The DMA stations tracked GEOSAT
+and the Doppler data were processed by the Naval Surface Warfare Center
+(NSWC). The NSWC provided the ephemeris information with the 3- to 5-meter
+accuracy required for radar calibration purposes. The GEOSAT was used by
+several of the test ranges until March 1990 when the onboard power system failed.
+Three years later, RADCAL, the first satellite developed specifically for radar
+calibration, was launched.
+
+Track Data Evaluation Methods
+
+Three primary methods are used by test ranges to monitor performance and
+calibrate radars through the use of satellites: BET, ORACLE/ORCA, and
+Ephemeris.
+
+The BET Method
+
+The Best Estimate of Trajectory (BET) is formed from radar track data
+provided by more than one radar. The BET software for satellite orbit
+determination can take advantage of constraining the trajectory to follow free-fall
+equations of motion. Because of this powerful constraint, only the orbital initial
+position and velocity are estimated. The quality of the BET is dependent on the
+number of radars used, the geometric location of the radars relative to the satellite
+pass, the quality of the received signal, and the quality of data produced by the
+individual radars. This method works well for some ranges where several radars
+are spread over a large area. The ETR is a good candidate for the successful use
+
+5
+
+
+
+--- Page 12 ---
+of this approach with several radars located between Patrick Air Force Base at the
+north end and Ascension Island at the south. The benefit of this geometry would
+be limited to satellites with the proper orbital inclination. The BET is formed by
+using track data from radars at the ends and other radars located in the
+Caribbean. Once the BET is formed, each radar is compared with the BET to
+determine individual performance. Weighting and the radar error model terms to
+be used for each radar can be assigned by the analyst. If a particular radar
+appears questionable, the BET can be rerun with this radar weighted out of the
+solution or a different model may be used. The new BET, no longer adversely
+influenced by the questionable radar, is then used as the standard for comparison
+with each of the radars. Examples of software used for this method are NITE,
+Trajectory Reconstruction and Analysis Method (TRAM), and TRACK.
+
+The ORACLE/ORCA Method
+
+A second method makes use of software that develops a trajectory based on
+track data from the radar under test (a single radar), and uses this trajectory to
+Measure errors in the same radar. At first this would appear unreasonable, since
+the trajectory is produced by the radar which is being tested; however, the orbital
+constraints mentioned earlier make it possible. In reality the method works
+within limits. Results of a study to determine accuracy and limitations is
+provided in appendix A. The ORACLE was developed by the Air Force at ETR in
+1969. In this software, the error model coefficients, along with the orbital
+parameters of the satellite (constrained by Newton’s laws of motion), are
+determined by a simultaneous least-squares solution. Initially ORACLE required
+a double revolution pass of the same satellite with the second pass occurring one
+orbital revolution after the first. The software was later modified to use data from
+a single pass. Both the modified version and the original have been used at WTR.
+The ETR uses the original version, now called ORCA. The modified version was
+made available to several other ranges,
+
+Although results can produce fair estimates of some parameters
+(comparison with other methods will be shown in appendix A), this software is
+usually used for a “quick estimate” of radar performance. Results are highly
+dependent on the target being tracked, the pass geometry, and the received signal
+quality. A more recent variation of this type of software is presently being used at
+the WTR. This version, known as the CAL program, permits the use of single or
+multiple stations to better estimate the trajectory for comparison with the
+individual radars. When multiple site data are input, this new version essentially
+produces a BET to enhance the quality of the trajectory and consequently the
+quality of the radar error estimates.
+
+The Ephemeris Method
+
+This method requires precise ephemeris data as a reference standard. In a
+typical calibration operation, the radar under test would track a suitable satellite
+
+6
+
+
+--- Page 13 ---
+and record time, range, azimuth, elevation, and range-rate data. The comparison
+of the radar measurements with the precision ephemeris standard then allows
+evaluation of radar performance by using the predictive system error model. In
+the case of RADCAL, precision ephemeris can be obtained through processing
+Doppler data collected by 16 ground stations operated by the DOD, NASA, and
+DOE ranges, or by 4 stations operated by the Navy Satellite Operations Center
+(NAVSOC) for Navy Navigation Satellites. Precise ephemeris information
+available in an earth-centered, earth-fixed coordinate system (ECEF usually
+denoted by the letters EFG) is obtained from NSWC.
+
+The analyst obtains ephemeris data from NSWC for the particular tracking
+period, for the radar site of interest, and transforms it to RAE and Rdot
+coordinates for the radar site being evaluated. As mentioned earlier, the RPM
+software was developed specifically to make use of this precise ephemeris data.
+The RPM is referenced in this discussion, because it is used by or is readily
+available to all test ranges. The radar track data, satellite ephemeris data, and
+site location information are used as inputs to the RPM software to compare the
+reference (computed) RAE data to the RAE and Rdot radar track data. The RPM
+program provides a listing and a plot of differences. Error estimates, depending
+upon analyst selection, are also provided as output. Estimated errors are then
+applied as corrections to the radar data using the system error model and plots of
+the residual errors are produced.
+
+Methods Advantages and Disadvantages
+The BET Method
+
+Results obtainable by this method vary depending on radar numbers, radar
+locations, pass geometry, and signal quality. Accuracy of the error estimates
+should surpass that using the ORACLE approach (since the BET is formed by
+using data from several radars) and, under ideal conditions, could approach the
+ephemeris method. However, accuracy of the BET method can be more variable
+when compared to using ephemeris, because results are easily affected by analyst
+experience and judgment. The best solution for the BET is obtained when several
+radars at different geographical locations are used. Scheduling a sufficient
+number of radars for simultaneous track may be difficult even though geometry
+may be ideal at some ranges. Results are not normally obtained for several days
+because of the time necessary to collect data and make the necessary computer
+runs; however, at ETR this process has been automated to produce results in
+much less time.
+
+ORACLE/ORCA Method
+
+The major advantage of the ORACLE/ORCA method is rapid turnaround for
+analysis. It is not necessary to wait for ephemeris data. In many cases, results
+
+7
+
+
+
+--- Page 14 ---
+can be produced at the radar site. It is possible for a single radar to track a
+satellite and produce results within 10 minutes after completion which can be a
+significant advantage under some circumstances. While experience has shown
+that results from a single track may be misleading, it may be possible to track
+several satellites in a fairly short period and the recovery of similar errors would
+tend to build confidence. This method has been used to provide a "quick look" at a
+radar after modification or major maintenance and later followed up with other
+methods.
+
+The ability to run this type of software at the site can be a definite
+advantage. Care must be taken, however, to avoid misinterpretation of results. If
+results are interpreted at the site, someone with analytical ability should be
+available to review the data and reduce the chances of misinterpreting the results.
+Some examples of problems which could mislead even experienced analysts are
+shown in appendix B.
+
+The major disadvantage is the ability to determine a given radar error
+model coefficient with accuracy and confidence. This method cannot be expected
+to produce the accuracy obtainable by using satellite ephemeris data.
+
+The Ephemeris Method
+
+The method which makes use of the precise ephemeris data has significant
+advantages. These advantages are described below.
+
+1. The standard for comparison is derived independent of radar data. The
+other methods depend on the radar data itself to estimate the position of the
+target.
+
+2. The accuracy of the Doppler derived ephemeris data furnished by NSWC
+provides target position accuracy of 3- to 5-meters over the entire pass.
+
+3. When compared with the BET method, the Ephemeris method is
+independent of analyst judgment. Radars cannot influence the estimated
+trajectory because of proper or improper weighting as selected by the analyst.
+
+4, A single radar can be evaluated completely independent of any other
+radars. This factor alone is significant, but it is also important from a scheduling
+viewpoint, because it is usually more difficult to schedule several radars
+simultaneously for a BET.
+
+5, The option exists to solve for several radar errors simultaneously
+without the additional burden of having to estimate the orbit. Droop, azimuth
+misalignment, azimuth bias, elevation bias, and others can be accurately
+estimated. In general, the coefficients can be more accurately estimated. In one
+example, the ephemeris was used to determine a site-location error. The use of
+
+8
+
+
+
+--- Page 15 ---
+ephemeris and the coherent transponders carried in the past have also provided
+an excellent means to measure range-rate bias errors and to evaluate phase-
+derived range systems at ranges where these exist.
+
+6. Software is available to run on several mainframe computer systems and
+on the IBM-compatible PCs.
+
+7. A satellite pass does not have to be selected with a geometry which
+satisfies multiple radars.
+
+In the past, a major disadvantage was that the ephemeris data were not
+normally available for 5 to 7 working days, because the time was required to
+collect the Doppler data and then to process this data to the required trajectory
+accuracy. Currently, these data are available for the RADCAL satellite within 2-3
+working days. Obviously a suitable satellite is required. Presently a calibration
+satellite (RADCAL) equipped with C-band radar transponders is available, but no
+such satellite was available for a 3-year period prior to the launch of RADCAL.
+Although there are currently several Navy navigation satellites equipped with
+Doppler transmitters, they are not equipped with C-band transponders. Because
+they are small and complex targets, the received signal levels are inadequate for
+use as calibration targets for all except high loop gain radars.
+
+Benefits Derived by Using Satellites
+
+There is no other way to routinely monitor and detect some of the numerous
+calibration and performance problems which have been discovered by tracking the
+GEOS, GEOSAT, and RADCAL satellites. Without this type of monitoring,
+
+. several of the problems identified and shown in appendix B would have been first
+observed during support of a live tracking operation, and the data distributed
+would have been adversely affected. Given the definition of radar performance
+maintenance that was provided earlier, it is hard to imagine another approach
+that could do the job or be as cost effective as tracking satellites. Experience of
+nearly 19 years using calibration satellites clearly supports this conclusion.
+
+A major benefit of satellite tracking is that it provides a dynamic target
+traveling at high speed, and at an altitude which makes it possible for several
+radars to simultaneously track at rates similar to those experienced during
+ballistic missile or space launch operations. Using satellites, range-rate systems
+can be exercised over velocities ranging from plus to minus 22,000 feet per second.
+Since satellite passes are predictable well into the future, tracks can be planned
+weeks in advance with complete confidence that a target will appear near the
+expected time. In an emergency, passes may be scheduled the same day. Satellite
+pass track geometry can be selected to amplify the effects of errors or system
+problems which might be suspect.
+
+
+--- Page 16 ---
+When the satellite carries a C-band transponder and suitable antenna
+system, the satellite track data is collected in a benign tracking environment
+which helps to expose radar system problems. Many of these problems could be
+much more difficult to observe using skin-track mode with its attendant lower
+signal-to-noise ratio (SNR) and greater target dependency. Precise reference
+ephemerides provide a readily available "truth reference” with which to evaluate
+the track data.
+
+Many of the radar problems identified via past satellite calibration efforts
+would have affected launch operation support if not discovered and corrected prior
+to launch. All would have had a serious degrading effect on user data, and some
+were significant enough to also adversely affect Range Safety Center data. Some
+examples are described next.
+
+Doppler Range-Rate Systems Acceleration Dependent Error
+
+In 1975, within months after GEOS-C tracks were initiated, the cause of a
+major range-rate measurement problem was identified in MIPIR class radars.
+Resolution of this problem had been pursued by WTR and other government
+agencies for years.
+
+The first missile launch with a coherent transponder was in 1971 and this
+problem had precluded the use of range-rate data by post-flight data users. It
+appeared as a large unmodeled error proportional to range acceleration. On all
+missile launch operations, the error was disguised by target dependent flame
+effects during powered flight which is also, of course, the period of high range
+acceleration and range acceleration change.
+
+The calibration satellite provided a target that could be tracked as often as
+four times a day. Although the total acceleration of the satellite is on the order of
+30 ft/sec/sec, the radar measurements in spherical coordinates (A, E, R and Rdot)
+can undergo very high accelerations and acceleration changes with the specific
+dynamics depending on the geometry of the pass. On a satellite pass, the range
+velocity is maximum while tracking it on the horizon as it moves more directly
+towards or away from the radar. Range acceleration is approximately zero at the
+horizon and is maximum at the point of closest approach (PCA). Since the
+Doppler-derived ephemeris data provided accurate position and velocity of the
+satellite, an excellent “truth reference" was available. In the relatively error free
+environment provided by transponder equipped satellite tracking, it was possible
+to confirm that the range-rate observation anomaly was indeed an acceleration
+dependent error. It was also noted that it was dependent on the radar Pulse
+Repetition Frequency (PRF) and that increasing the PREF decreased the effect of
+the error. The error was found to be repeatable and the problem turned out to be
+a design deficiency which was corrected by WIR at Vandenberg Air Force Base.
+The effect of the design problem was a timing error in the range-rate data caused
+by delays in the Doppler update track loop.
+
+10
+
+
+
+--- Page 17 ---
+This problem was detected again several years later at the WTR’s High
+Accuracy Instrumentation Radar (HAIR) after installation of the Doppler Velocity
+Extraction Subsystem (DVES). The manufacturer had not caught this problem in
+the design. The error was also discovered years later at another radar after depot
+level maintenance was completed. In each case it was easily identified by satellite
+tracking.
+
+Problems in the FPQ-6 RECS U; de
+
+After the Radar Embedded Computer System (RECS) modification was
+made at the Pillar Point Air Force Station FPQ-6 radar, large angle trends were
+repeatedly observed in satellite track data. Using the variable geometry afforded
+by an orbiting satellite, passes were planned so as to have very high angular rates
+to amplify the effect of the problem. Numerous tracks showed this error to be
+repeatable. Repeatability is a key feature in solving many problems, and the
+satellite provides a target for repeatable testing. The problem, which was
+eventually found to be a time tag error unique to the angle data, was caused by a
+wiring problem.
+
+The Nth Time Around Range Problem at Kokee Park
+
+A range measurement problem, characterized by increased noise and
+trending, appeared in Minuteman reentry vehicle (RV) track data collected by the
+Kokee Park FPS-16 radar. At distances in the vicinity of 512 and 1024 miles,
+large errors in observed range were noted. Several satellite tracks were used to
+confirm that the problem was related to the Nth time around subsystem within
+the range machine. When working correctly, the Nth time around system permits
+the radar to track through regions where returns from the target coincide with the
+normal time for subsequent transmitter firings. The error was initially observed
+on a launch operation through a BET analysis, Since this error was visible in
+satellite track data, several tracks were scheduled to troubleshoot and eliminate
+the problem and confirm the fix. This error could only be observed in digital data,
+and there was no other available method to reproduce it.
+
+A Doppler System Problem at the MPS-36
+
+A large error in measured range-rate was observed at the Pillar Point Air
+Force Station MPS-36 radar when the range-rate was greater than 16,000 feet per
+second. Because of this range-rate, the error was only observable in ballistic
+missile track and satellite track data. This error has reoccurred on two occasions
+some years apart. It is clearly observable in satellite track data and detectable as
+part of a routine maintenance program using satellites. The system anomaly, if
+not detected and eliminated, would have resulted in unusable data being recorded
+during a missile tracking operation. Aircraft could not be used to locate this
+error, since they cannot achieve the necessary velocities for problem detection.
+
+11
+
+
+--- Page 18 ---
+Data Time Tag Error Detection
+
+Timing errors of 9 milliseconds at Tonopah Test Range and 3 milliseconds
+at Edwards Air Force Base radars were detected using the satellite and the
+associated ephemeris data. These sites used Cesium clocks for timing, but the
+errors resulted from the method employed to record data on tape. These errors,
+while easily detected with a highly dynamic target, were not detected in the data
+collected on the targets normally tracked by these radars.
+
+Other Advantages Offered by Satellite Tracking
+
+Engineering and maintenance certification is much easier with the satellite.
+It is possible to install major modifications in radar systems, track several
+satellite passes, and certify the radar as operational. Several radar problems have
+been discovered after system modifications in satellite track data. Problems have
+also been found after depot-level maintenance and other maintenance programs.
+Satellites with their coherent C-band transponders provide the only means to test
+radar hardware and software modifications in a dynamic environment similar to
+that in which the radar is to be used. With any such satellite, there are suitable
+passes available several times each day to provide tracking opportunities and,
+consequently, to provide assurance that the radars will be ready to support a
+launch operation. A satellite such as GEOSAT has provided a maintenance tool
+unmatched by anything else for monitoring radar performance. It has provided
+the tool to identify and to correct several major problems with minimal impact on
+operational support and has proven invaluable to engineering elements in their
+radar engineering efforts.
+
+Cost savings is significant when compared to other methods previously used
+at some of the ranges. For example, at WTR, radars track a satellite for 15
+minutes instead of the several hours previously required for tracking an
+instrumented (expensive to operate) aircraft. Additionally, a greater number of
+errors can be measured. Tracks can be accomplished at predictable times, usually
+during the day instead of at night, to reduce overtime. Unlike the aircraft, the
+satellite never cancels and never holds. Data processing time, which consumed
+many man-hours and a relatively large amount of computer time, was reduced to
+minutes for setup and less than 1 minute to run on a personal computer.
+
+Practical Considerations for Radar Calibration
+
+Scheduling and Pass Selection
+
+Even though a satellite may be in an orbit suitable for radar calibration,
+passes must be selected which provide the best opportunity to measure the errors
+of interest. Errors easily measured by tracking satellites are azimuth bias,
+
+12
+
+
+
+--- Page 19 ---
+elevation bias, range bias, range-rate bias, azimuth RF misalignment (azimuth
+skew), and droop. Dynamic lag may also be evaluated. Errors such as axis
+nonorthogonality, pedestal mislevel, and encoder nonlinearity are best measured
+by other means. Consideration must be given to the errors to be measured prior
+to selecting a satellite pass for radar calibration.
+
+While any pass may be used for estimating range bias, this is not the case
+for some of the angular errors. Antenna droop and azimuth misalignment are
+examples of errors where the magnitude varies as a function of the elevation
+angle. The droop error looks very much like elevation bias if a pass with a
+maximum elevation angie of only 15° is tracked. The droop error is a function of
+the cosine of elevation and the difference between the cosine of 0 and 15° is
+negligible. Azimuth misalignment is a function of the secant of elevation which
+also changes little unless elevation is changed sufficiently. On the other hand, a
+pass where the radar tracks from the horizon to an elevation angle of 80° may be
+used to provide good estimates of these errors.
+
+The Normal/Plunge scenario should be considered for tracking the high
+elevation passes. Plunge refers to tracking with the antenna between 90 and 180°
+in elevation. In this scenario, the satellite is acquired in the normal position at or
+near the horizon. Track is subsequently dropped just before (or after) PCA and
+the target is reacquired in the plunge mode for tracking to the horizon. This type
+of track is very useful for separating the azimuth bias from the azimuth
+misalignment error, because, unlike the bias, the sign of the misalignment error
+will change between normal and plunge. This mode also extends elevation track
+beyond 90° for evaluation of droop symmetry.
+
+Pass selection is made by using the NORAD two line element set and
+prediction software to provide time at the horizon and time at PCA for a desired
+satellite. Azimuth, elevation, and range are also given for these times, so suitable
+passes may be selected for tracking. An example of a two line element set for
+object 22698 (RADCAL satellite) is provided below.
+
+NORAD 2 LINE ELEMENT SET
+
+1 22698U 93041A 94192.83735015 .00000041 00000-0 11713-40 3122
+2 22698 89.5478 308.1313 0093279 106.1395 255.0087 14.21315027 54095
+
+Preliminary Pass Predictions
+
+An example of information produced by using the element set with the
+LOOKS program appears on the following page. This information, showing
+predictions for three radar sites for a 4-day period, would be used for planning and
+scheduling of radar tracks. The prediction only shows information for PCA.
+Suitable calibration passes could be selected from this list.
+
+13
+
+
+
+--- Page 20 ---
+Site
+Mugu
+
+TPQ-1
+MPS-3
+
+Site
+Mugu
+
+TPQ-1
+MPS-3
+
+Site
+MPS-3
+TPQ-1
+Mugu
+Site
+MPS-3
+TPQ-1
+Mugu
+Site
+Mugu
+TPQ-1
+MPS-3
+Site
+TPQ-1
+MPS-3
+Site
+
+MPS-3
+TPQ-1
+Mugu
+
+Site
+
+MPS-3
+TPQ-1
+Mugu
+
+Site
+Mugu
+
+TPQ-1
+MPS-3
+
+3001
+23003
+213003
+
+3001
+23003
+213003
+
+213003
+23003
+3001
+
+213003
+23003
+3001
+
+3001
+23003
+213003
+
+23003
+213003
+
+213003
+23003
+3001
+
+213003
+23003
+3001
+
+3001
+23003
+213003
+
+Yr
+
+94
+94
+94
+
+Yr
+
+94
+94
+94
+
+Yr
+
+94
+94
+94
+
+Yr
+
+94
+94
+94
+
+Yr
+
+94
+94
+94
+
+Yr
+
+94
+94
+
+94
+94
+94
+
+94
+94
+94
+
+Predicted Pass PCA Time for Object # 22698
+
+Day
+
+286
+286
+286
+
+Day
+
+286
+286
+286
+
+Day
+
+286
+286
+236
+
+Day
+
+286
+286
+286
+
+Day
+
+287
+287
+287
+
+Day
+
+287
+287
+
+Day
+
+287
+287
+287
+
+Day
+287
+
+287
+287
+
+Day
+288
+
+288
+288
+
+PCA
+01:21:47
+01:22:01
+01:22:55
+
+PCA
+03:02:23
+03:02:33
+03:03:23
+
+PCA
+13:40:51
+13:41:45
+13:41:57
+
+PCA
+15:22:21
+15:23:05
+16:23:11
+
+PCA
+02:41:45
+02:41:65
+02:42:45
+
+PCA
+
+04:23:39
+04:24:25
+
+PCA
+13:19:59
+13:20:53
+13:21:07
+
+PCA
+15:01:45
+15:02:29
+15:02:35
+
+PCA
+02:21:07
+
+02:21:19
+02:22:09
+
+Start
+01:15:21
+01:15:49
+01:16:55
+
+Start
+02:54:19
+02:54:27
+02:55:16
+
+Start
+13:34:26
+13:35:09
+13:35:11
+
+Start
+15:15:03
+15:15:56
+15:16:08
+
+Start
+02:33:38
+02:33:49
+02:34:41
+
+Start
+
+04:17:42
+04:17:57
+
+Start
+13:14:12
+13:14:55
+13:14:64
+
+Start
+14:54:18
+14:55:07
+14:55:18
+
+Start
+02:13:05
+
+02:13:19
+02:14:14
+
+Stop Length El
+
+01:28:03
+01:28:04
+01:28:48
+Stop
+03:10:17
+03:10:28
+03:11:17
+Stop
+13:47:11
+13:48:14
+Stop
+15:29:32
+15:30:07
+15:30:06
+Stop
+02:49:38
+02:49:48
+02:50:35
+Stop
+
+04:29:32
+04:30:47
+
+Stop
+13:25:39
+13:26:46
+13:27:12
+
+Stop
+15:09:03
+15:09:43
+15:09:47
+
+Stop
+02:28:55
+
+02:29:03
+02:29:48
+
+14
+
+min.
+12.7
+12.3
+11.9
+
+Length
+min
+
+16.0
+16.0
+16.0
+
+Length
+
+min
+12.8
+13.1
+13.4
+
+Length
+
+min
+14.6
+14.2
+14.0
+
+Length
+
+min
+16.0
+16.0
+15.9
+
+Length
+
+11.8
+12.8
+
+Length
+11.4
+
+iL9
+12.3
+
+Length
+
+14.7
+14.6
+14.5
+
+Length
+15.8
+
+15.7
+15.6
+
+deg.
+13.99
+12.34
+11.27
+
+El
+dag
+62.45
+10.97
+82.70
+
+El
+deg
+16.69
+19.06
+21.64
+
+Fl
+
+deg
+48.14
+36.81
+31.90
+
+deg
+89.27
+81.09
+70.33
+
+deg
+10.08
+13.26
+
+deg
+11.00
+12.59
+14.47
+
+deg
+68.88
+55.27
+47.54
+
+deg
+63.48
+56.00
+48.82
+
+as
+deg.
+75.43
+TA.B2
+12.80
+
+Ax
+deg
+288.48
+267.79
+269.16
+
+Az
+deg
+80.54
+83.05
+84,17
+
+Az
+deg
+277.48
+277.80
+278.71
+
+deg
+286.59
+
+85.97
+
+84.89
+
+deg
+280.81
+280.77
+
+deg
+
+78,13
+80.38
+81.74
+
+deg
+273.63
+275.36
+276.78
+
+deg
+
+85.11
+83.57
+82.86
+
+Rag
+km
+2427.58
+2545.03
+2622.51
+
+Rng
+km
+1081.27
+994.09
+950.84
+
+Rng
+
+kn
+2041.17
+1906.01
+1778.36
+
+Rng
+
+km
+1105.25
+1277.82
+1403.22
+
+Rng
+km
+043.54
+952.97
+991.22
+
+Rng
+
+km
+2717.97
+2468.99
+
+Rng
+
+km
+2424.71
+2302.68
+2173.86
+
+Rng
+km
+886,12
+987.32
+080.96
+
+Rng
+
+km
+1035.25
+1103.66
+1192.40
+
+Rev
+
+8733
+6733
+8733
+
+6734
+6734
+6734
+
+Rev
+
+6740
+6740
+6740
+
+6T41
+6741
+6741
+
+6748
+6748
+6748
+
+6749
+6749
+
+Rev
+
+6754
+8754
+8754
+
+6755
+6755
+8755
+
+Rev
+6762
+
+8762
+6762
+
+
+
+--- Page 21 ---
+Site
+
+Mugu 3001
+TPQ-1 23003
+MPS-3 213003
+Site
+
+MPS-3 213003
+TPQ-1 23003
+Mugu 3001
+Site
+
+Mugu 3001
+TPQ-1 23003
+MPS-3 213003
+Site
+
+Mugu 3001
+TPQ-1 23003
+MPS-3 213003
+Site
+
+MPS-3 213003
+TPQ-1 23003
+Mugu 3001
+Site
+
+MPS-3 213003
+TPQ-1 23003
+
+Yr
+
+94
+
+94
+94
+
+Day
+288
+
+288
+288
+
+Day
+288
+
+288
+288
+
+Day
+289
+
+289
+289
+
+Day
+289
+
+289
+289
+
+Day
+289
+
+289
+289
+
+Day
+
+289
+289
+
+PCA
+04:02:41
+04:02:47
+04:03:33
+
+PCA
+14:41:05
+14:41:51
+14:41:57
+
+PCA
+02:00:31
+02:00:43
+02:01:35
+
+PCA
+03:41:61
+03:41:59
+03:42:45
+
+PCA
+14:20:23
+14:21:09
+14:21:17
+
+PCA
+
+16:01:03
+16:01:41
+
+Start
+03:56:13
+03:56:04
+03:56:30
+
+Start
+14:33:36
+14:34:24
+14:34:33
+
+Start
+01:52:42
+
+1:52:59
+01:53:57
+
+Start
+03:34:46
+03:34:43
+03:35:17
+
+Start
+14:12:59
+14:13:44
+14:13:52
+
+Start
+
+15:55:02
+15:56:11
+
+Stop Length
+min
+04:09:03 12.8
+04:09:24 13.3
+04:10:30 14.0
+
+Stop Length
+min
+14:48:25 14.8
+14:49:11 14.8
+14:49:17 14.7
+
+Stop Length
+min
+02:08:07 16.4
+02:08:14 15.3
+02:08:58 15.0
+
+Stop Length
+min
+03:48:48 14.0
+03:49:06 14.4
+03:50:05 14.8
+
+Stop Length
+min
+14:27:39 14.7
+14:28:29 14.8
+14:28:39 14.8
+
+Stop Length
+min
+16:07:01 12.0
+16:07:10 11.0
+
+El
+
+deg
+13.30
+15.45
+19.21
+
+El
+
+deg
+81,12
+83.24
+72,31
+
+El
+
+deg
+43.39
+38.51
+34.18
+
+deg
+19.60
+22,37
+27.10
+
+El
+
+deg
+54.44
+65.90
+76.08
+
+El
+
+deg
+14.34
+10.62
+
+Az
+deg
+278.94
+278.16
+277.84
+
+Az
+
+deg
+
+93.18
+269.50
+275.74
+
+Az
+deg
+83.16
+82.18
+80.59
+
+Az
+deg
+276.37
+275.85
+275.22
+
+Az
+deg
+89.86
+90.37
+89.53
+
+Az
+deg
+285.17
+285.99
+
+Rng
+
+km
+2465.07
+2317.15
+2087.96
+
+Rng
+km
+841.16
+836.07
+867.43
+
+Rng
+
+km
+1282.46
+1382.76
+1488.10
+
+Rng
+
+km
+2065.98
+1925.09
+1719.75
+
+Rng
+km
+995.63
+900.19
+852.73
+
+Rng
+
+km
+2183.47
+2449.32
+
+6763
+6763
+6763
+
+Rev
+6769
+
+6769
+6769
+
+6776
+6776
+6776
+
+Rev
+6777
+6777
+6777
+Rev
+6783
+6783
+6783
+Rev
+
+6784
+6784
+
+This example indicates that RADCAL is viewable during four different periods
+
+on day 286. Each line provides PCA time with azimuth, elevation, and range
+
+points. Since data are supplied only for PCA, the elevation column displays the
+maximum elevation during the pass. Although any pass may be used as a general
+check of the radar, only the higher elevation passes would be used to evaluate the
+
+azimuth misalignment or droop errors. Consequently, the two passes with low
+
+elevation angles at PCA would not normally be selected for tracking. The second
+pass on day 286 (Rev 6734) provides good pass geometry, and the program is used
+
+to expand information for the MPS-36 radar as presented next. The first and
+third lines show horizon time. Information at PCA appears on the second line.
+
+This information would be passed to the radar site for scheduling purposes.
+
+15
+
+
+--- Page 22 ---
+MPS-36
+Yr Day
+94 286
+
+94 286
+94 286
+
+Expanded Pass Information
+
+Epoch 94291.47055210
+
+Time
+
+sec
+10515.841
+11003.000
+11476.927
+
+Time
+
+02:65:15.841
+
+El
+
+deg
+.00
+
+03:03:23.000 82.70
+
+03:11:16,927
+
+.00
+
+Set # 348
+
+Az
+deg
+178.64
+269.11
+357.82
+
+Object 22698 Rev 6734
+Range Edot Adot Radot
+ky ds ds ky/s
+3784.91 -0581 .0053 -7.1116
+
+950.56 -.0097 3.8429 -.0309
+3691.08 -.0598 .0078 7.1428
+
+if the radar site does not have software for automatic acquisition, the
+program may be used to produce look angles at selected intervals for manual
+acquisition. An example of such an output with 30 second intervals selected is
+
+shown
+
+MPS-36
+Yr Day
+
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+94 286
+
+Radar Look Angies for Object ¥ 22698
+
+below.
+Epoch 94295,48349248
+
+Time Time El
+
+sec deg
+10530.000 02:55:30.000 84
+10560.000 02:56: .000 2.69
+10590.000 02:56:30.000 4.66
+10620,000 02:57: +.000 6.79
+10650.000 02:57:30.000 9.10
+10680.000 02:58: .000 11.64
+10710.000 02:58:30.000 14.46
+10740.000 02:59: .000 17.66
+10770.000 02:59:30.000 2131
+10800.000 03:00: .000 25.58
+10830.000 03:00:30.006 30.65
+10860.000 03:01: .000 36.77
+10890.000 03:01:30.000 44.27
+10920.000 03:02: .000 53.650
+10950.000 03:02:30.000 64.61
+10980.000 03:03: .000 76.86
+11010.000 03:03:30,000 81.88
+11040.000 03:04: .000 70.82
+11070.000 03:04:30,000 58.79
+11100.000 03:05: .000 48.47
+11130.000 03:05:30.000 40.03
+11160.000 03:06: .000 33.16
+11190.000 03:06:30.000 27.52
+11220.000 03:07: .000 22.83
+11250.000 03:07:30.000 18.84
+11280.000 03:08: .000 15.40
+11310.000 063:08:30.000 12.37
+11340.000 03:09: .000 9.67
+11370.000 03:09:30.000 7.24
+11400.000 03:10: .000 5.01
+11430,000 03:10:30.000 2.95
+11460.000 03:11: .000 1.03
+
+Set # 349
+
+Az
+deg
+178.71
+178.89
+179.09
+179.31
+179.56
+179.85
+180.18
+180.58
+181.07
+18168
+182,48
+183.59
+185.24
+188.00
+193.66
+21125
+294.10
+336.31
+346.70
+349,58
+351.70
+353.06
+354.02
+354.75
+355.33
+355.80
+356.21
+356.57
+356.88
+357.17
+357.44
+357.69
+
+16
+
+Object 22698 Rev 6734
+Range Edot Adot Rdot
+ky ds ds ky/s
+3684.01 .0597 .0056 “TAL
+3470.74 .0635  .0062 -7.1059
+3257.74 .0681 .0069 -7.0922
+3045.32 .0737 .0078 -7.0678
+2833.82 .0806 .0089 -7.0300
+2623.69 .0891 .0103 6.9751
+2415.54 .0998 .0121 -6.8975
+2210.15 .1135 .0146 -6.7894
+2008.60 .1312 .0180 6.6389
+1812.42 .1543 = .0231 6.4284
+1623.77 1849 =.0309 -6,1310
+1445.83 2251 .0441 = -5.7057
+1283.30 .2770 .0687 -5.0924
+1142.96 .3391 .1237 A217
+1034.08 .3988  .2877 ~2.9855
+
+967.46 3922 1.1613 -1.4026
+
+952.12 -2131 3.1014 .3943
+
+990.47 -4174 .5325 2.1284
+1076.79 -3768  .1829 3.6658
+1200.72 -.3117 .0913 4.6374
+1351.88 -.2533 .0552 5.3941
+1522.06 -.2065 .0375 5.9196
+1705.47 -.1707 .0275 6.2857
+1898.13 -.1436 .0214 6.5436
+2097.35 -.1230 .0174 6.7275
+2301.27 -.1072 §.0146 6.8600
+2508.58 -0950 .0126 6.9557
+2718.34 -.0853 0111 7.0246
+2929.86 -0O775 .0100 7.0734
+3142.59 -.0713 .0092 7.1068
+3356.14 -.0661 .0085 7.1280
+3570.18 -.0619 .0080 7.1395
+
+
+--- Page 23 ---
+Tracking Considerations
+
+The reasons for tracking satellites are numerous, and so are the considera-
+tions for setup and operation of the radar. Setup may vary depending on test
+requirements. For the purpose of routine radar calibration and performance moni-
+toring, consistency is very important. It dictates that system preoperational
+calibrations be accomplished in accordance with a procedure, and that operating
+parameters such as servo bandwidth and pulse width be consistent from pass to
+pass. If radars of the same or similar type, will be compared, it is also important
+that tracking parameters be the same at all radars. Radar data can certainly be
+improved by correcting for known errors provided the pass-to-pass variability is
+low. Consistency during operation and setup of the radar is necessary to reduce
+variability of the estimated errors to a minimum. The following chart shows esti-
+mates of azimuth misalignment, elevation bias, range bias, range-rate bias, and
+droop for a 3-month period at a MIPIR radar. The RADCAL satellite was used to
+estimate the errors. Note that although the azimuth misalignment error at this
+radar is large (-0.16 mils), the standard deviation is low (0.02 mil). Therefore, the
+azimuth misalignment error at this radar can be corrected for in post-mission
+processing with confidence since the estimate for this error is consistent from one
+tracking operation to the next. The standard deviation for the range bias estimate
+(3 feet) would not be this small if the radar operators had not properly calibrated
+the radar prior to tracking. Once established, any significant increase in the
+standard deviation would normally be cause to suspect a problem with the radar.
+
+Quarterly Statistics for TPQ-18 Radar
+DATE REV/ AMIS EBIAS RBIAS RDOT DROOP AZERO SIG SIG SIG SIG DELTA
+
+OP # A E R RDOT TIME
+
+mils mils feet fvs mils mils msec
+08-Jul-94 6367 -0.15 0.04 -7 -0.05 0.02 0.02 2 0.09 -0.53
+22-Jul-94 6565 -0.18 0.06 -1 NE 0.03 0.03 3 N.E 0.03
+26-Jul-94 6622 -0.14 0.01 8 ~0.02 0.02 0.02 5 0.03 -0.17
+29-Jul-94 5664 -0.17 0.01 -1 -0.02 0.02 0.03 3 0.07 -0.19
+02-Aug-94 5721 -0.14 -0.01 “7 -0.04 -0.10 0.01 0.03 0.02 3 0.09 -0.66
+08-Aug-94 5806 -0.14 0,04 6 -0.01 0.04 0.03 3 0.05 -0.15
+26-Aug-94 6061 -0.12 0.05 3 -0.02 0.03 0.04 3 0.08 -0.35
+01-Sep-94 6146 1 -0.14 0.02 0 -0.02 0.03 0.04 3 0.08 -0.30
+02-Sep-94 6160 -0.16 0.00 -2 -0.02 0.12 0.01 0.03 0.02 2 0.10 -0.29
+09-Sep-94 6259 -0.15 -0.02 0 -0.02 0.03 0.06 2 0.11 -0.23
+14-Sep-94 6330 -0.15 -0.04 4 -0.03 0.09 0.04 2 0.10 -0.46
+15-Sep-94 6344 -0.19 -0.10 -5 -0.02 0.08 0.06 3 0.10 -0.44
+20-Sep-94 6416 -0.13 -0,02 3 0.02 0.04 0.08 2 0.09 -0.20
+21-Sep-94 6429 -0.16 -0.02 -2 -0.02 0.03 0.03 2 0.09 -0.24
+22-Sep-94 6443 -0.18 0.01 3 -0.01 0.02 0.04 2 0.08 0.01
+27-Sep-94 6514 -0.17 0.01 3 -0.02 0.03 0.04 3 0.09 -0.31
+28-Sep-94 6528 -0.18 0.00 7 0.00 0.02 0.03 2 0.08 0.07
+28-Sep-94 6528 -0.18 0.00 7 0.00 0.02 0.03 2 0.08 0,07
+
+AVERAGE 0.16 000 <4 -0.02
+STD DEV 0.02 0.04 3 0.01
+17
+
+
+--- Page 24 ---
+Considerations During Analysis
+
+This document is not intended to present details concerning the analysis of
+satellite tracking data; however, some precautions are in order concerning the use
+of a priori corrections. If a program such as RPM is used, it is easy to produce
+incorrect estimates for some of the errors. For example, if the azimuth bias is
+significant and RPM is used to estimate azimuth RF misalignment during a
+normal only (no plunge) pass, an error in the estimate will result. The azimuth
+bias should be known and used as an input to the program prior to execution.
+The actual bias can be determined by star observations (recommended method) or
+by solving for both the misalignment and the bias using the normal/plunge
+tracking mode. Errors in the estimate of azimuth misalignment will also occur if
+the axis nonorthogonality error is not known or corrected during program
+execution. In one case, the error is a function of the tangent of the elevation
+angle, and in the other, it is a function of the secant of elevation.
+
+The following graphs of the Multiple Object Tracking Radar (MOTR)
+azimuth residuals illustrate the problem. Figure 1 shows residual errors when the
+program does not solve for or correct for any parameters affecting azimuth. It is
+the equivalent of comparing the MOTR azimuth data with the reference ephemeris
+for the satellite, where all errors appear in the plot. In figure 2, the program is
+allowed to solve for and correct for azimuth bias, azimuth misalignment (skew),
+and axis nonorthogonality. The corrections applied are +0.31 mil for azimuth
+misalignment, -0.26 mil for azimuth bias, and +0.04 mil for nonorthogonality and,
+except for the random errors, the residual errors are small. Note that the solution
+for azimuth misalignment and azimuth bias are almost equal in magnitude and
+opposite in sign. Figure 3 shows results when the program solves for azimuth
+misalignment and azimuth bias. Estimates of the azimuth misalignment term is
++0.25 mil and the bias estimate is -0.22 mil. In figure 4, the program is allowed
+to solve for azimuth misalignment only. A value of 0.10 is estimated and residual
+errors are much greater. Figure 5 shows results when solving for bias and
+nonorthogonality. Bias is estimated at -0.03 mil and nonorthogonality is +0.19
+mil, producing low residuals as shown in the graph. The results indicate that
+nonorthogonality and azimuth misalignment are highly correlated. In addition,
+solving for RF misalignment without using an a priori correction for bias can
+produce misleading results. Nonorthogonality and azimuth bias can be messured
+independently and a priori corrections can be applied in the program to better
+estimate the other terms,
+
+Several graphical examples of radar errors detected as a result of tracking
+satellites are presented in appendix B. These examples clearly show the
+requirements for radar performance monitoring if quality data is a requirement.
+While some of the examples in appendix B were furnished by other ranges, the
+majority were produced by the Air Force 30th Space Wing formerly referred to in
+this document as the Air Force Western Test Range.
+
+18
+
+
+--- Page 25 ---
+“SLOMISYydy/ZOTTL/FZOL0 AQ “1 CansLy
+
+9° eBy9 a C1IN)
+ost) «62 «(930)
+£°9S¢ W (930) LO-410W yoOEZO 12 3LIS 766L “90E Ava
+: sov P6922 19ar80
+ooo" R2:2E°E1 (sy }@) S]ENMpises ALONIZ¥ O00" LESS¥ == COO" LS*ez:c1
+g2r2¢ Svt9E S : * iy Otfse 922ee vite oorre 2bi6 #8562 ts'e2
+ooo"zts = AL6" Sly * . ¥ OOS"SS2 Zby'siz = eee’cdl = Os2°6zl = 29L°98 = SBOTEY §=— 000° 000"
+026"
+oee*-
+ove"-
+
+ASISARSLERSS
+
+=e 88
+a ge gE
+satel ae eRe Bl BER yee
+2 8 BRP BPP eeEED FepeEe | ER BEEN EE
+Sees ye ueel Be eeER wanes a ad
+OCeEES Bt eRe one eae
+
+ozg"-
+ogz"-
+ove":
+oz" -
+ov:
+ozi--
+080" -
+ov0"-
+900°
+
+0%0"
+
+ono”
+
+(241) “Les * "971L- * “SSLZb- “69 LBL
+
+“ “9 “el *s9 * “of "Le
+
+“902 “6t2 “892 “See . “OE “sS€ . *
+“bbZ26EE “LzOSSe2 "eZz0bZ92 czas "SIIGLZE “OSZLS6E “2529929 “GSLZ6SS ©
+
+
+
+--- Page 26 ---
+‘spomoyda/ZOzLL/FZOLO ASW "2 amBpy
+
+2 Be LO-¥10H 900820 12 LIS +661_'905_1¥0
+96922 133r00
+000" a2 228751 3218) Syenpyses HIPRIZY OOO ESey = GOO"ESISZ7E)
+le cytes =a oe : 3 TE aS ae
+0O'Zis Zte'E2¥  EERTOEY ; : a
+O96"-
+O26"
+ove"
+ove"
+00g"
+O92":
+ozZ°-
+
+tH ts os “ ase
+ebb He See tt ette Teheran gusese oe foe ++ les ae ales Pie oe ee ey
+EE earner gene ig gg EY EET OO ERE ER ER EE
+++ eve ce je seveses|s eenen +] se cere | seve ou gen usEEE ore.
+
+gest ryegst “9h99 Zee "99td- "OOSEL- *GSLZt- = "69R61- — “SEEOZ~
+
+W “19 7] £9 ed "SE “Le "02
+. “964 “902 “6l2 “ez “Ses "YE “698 “SSE “5S¢ .
+“GELORRY “ZGUEBOY “LIZZSEE “LZOSGOZ “ZZOLZ9Z ‘¥SGUIEZ “SPLGIZE “GSZINSE “ZEZ9eLy “SbLZESS *
+. ___ S1¥BwaRd3/20z11/¥2020 ATM
+
+20
+
+
+--- Page 27 ---
+“sAOUIOYTT/ZOSLL/FZOLO ACY °§ OANST.T
+
+9° Se7e a lia)
+o°st 3 (930)
+S*LéL . £°9Se ¥ (930) 10-3108 YOUE2O te F1IS
+
+sol
+000"82=Z5°EL (358)om12 SA mt Or syerpisas = HISWIZ¥ GOO" LESs¥ == 000°
+wut S¥?9E 209g B
+
+ene e unre rece
+
+sanaaganseaaqgegaeeaggea *
+
+6L3SE 9E59E 34 OL?£e $222k fv7le oor Le 2120¢ YEH62
+Sk ee
+
+OOO*ZLS §=LIG"EZY §=ESBOEY Ose°Z8E LOOSE «SBS"IOL «OCS*es2 §=Lte*SI2 §«Ses"ezb | =6Ose2°6zk LOL OT £90"cy
+seen sen ee el vee
+
+. i
+“Lee “SSL “OOSEL- “SSLLL- "69L6I- = "SEEOZ- = *
+
+t74 sg * px4 “02
+. * 02 . "892 "See "are “67E "Se “Sse *
+“2828809 “LLZZ6se ° 2 “e20bs92 “¥SSBISZ “BTLELZE “9SZISSE “ZS29rL “SS6LZ6SS *
+SIBIWINdE/ZOLLA/>ZOL0 AR
+
+
+
+--- Page 28 ---
+OPE cyige
+
+‘sLIOMIOYIA/ZOSLL/FZOLO ACY “y ONBLT
+
+“955 v (930) 10-4108 YOOEZTO 12 3LI8 8641 5508 va
+. 1
+het OTT S\erp}ss RINWIZY OOO LESSy =e OOO ESteeict
+20:95 Citiss z : ObFSt 92*2t erie ODE 2t?oe bet 4 ts? Re
+
+OOO'LIS ZI6"E2y seeoss oslZee AOR eyE CUSIO£ COSace Zby'SLZ See'Zet «OSz"62t «LS SROTEY =O
+
+"92 "se “oy “3y “SE
+
+“Séb “$02 : . “ene “6YE "GSE .
+
+"QEz0eRy “ZRLEReOy “Lizzsee “beasee2 “zzo1z9z2 “esselee “SPlesZ£ “9SZLOSE “6612655 “OSYSOYD
+$1853Hd3/Z207L1/ 492020 ARH
+
+q
+a
+v
+a
+
+
+--- Page 29 ---
+*sHtourayday/ZOSLL/FZOLO AOY “g OANSTT
+
+98879 a C1dd
+
+ost 3 (930)
+
+£° os vy (930) bO-4LOW S00E20 12 31Is y60L ‘SOE AVG
+
+69e2 13°80
+
+O00 eR: As*Et . . f moto Syenpjses  HINMIZ¥ OOO" ISSEY == 0001S *9ziEi
+4 Ser9e 20°9£ 6beSE 3 = OLise 9e72e £y=Lf 00: LE 2b°0£ ch isig2
+
+OOO°ZIS §LIG°EZY §=«EEROEY §=6—OSZ*ZEE ° * Oos"sse Ziy’sk2 fse"2zt | =Gse"6zk Z9L*9@ = S80" EY
+
+ase *
+
+$8858
+
+s
+
+Ce
+.
+
+ASSES SARS
+
+RSRe8
+
+oso"
+0v0"
+000°
+070"
+090"
+ca
+09:
+
+“OESLL . . . ° “ “SSLZL- = “6916 -
+“cE “5F . . . + “9E “22
+. “61 "902 . °6%E “SSE .
+
+
+
+--- Page 30 ---
+APPENDIX A
+SINGLE REVOLUTION ORACLE ACCURACY
+
+
+
+--- Page 31 ---
+A comparison of results to determine the accuracy of the two-pass ORACLE
+software, now referred to as ORCA, was made in 1980. Although not shown here,
+these results were not significantly better than those obtained from the program
+after it was modified to work with a single pass.
+
+Single-pass ORACLE results were compared with RPM (using ephemeris
+data processed by NSWC) in 1989 and more extensively in 1990. Some ezamples
+from the 1990 ORACLE comparison are presented and explained here. Results for
+all radars used in this test are included. These important points should be kept in
+mind.
+
+1. The ephemeris data are considered to be the standard for determining
+radar errors. Thus the errors derived from RPM software using the ephemeris
+data were considered to be the standard by which the ORACLE results were
+judged.
+
+2. The GEOSAT satellite was used for all tests. The signal was from a
+point source (antenna) and was supplied by a 100-watt transponder. Signal level
+at the radars was above 20 dB signal-to-noise ratio with no fading during the
+pass.
+
+3. Although the results from ORACLE may look very good for some
+measured parameters, it has definitely been determined that stability is much
+poorer for skin-tracked targets. This stability was immediately evident after the
+loss of GEOSAT when the skin mode was used for tracking other satellites. It is
+obvious that good data is essential for building a high quality reference orbit.
+
+An example of how results were compared for each radar is at table A-1.
+The table on the left shows radar errors estimated for the HAIR radar (033001)
+using the RPM software. The Naval Surface Warfare Center (NSWC) supplied the
+ephemeris data derived from Doppler data from the GEOSAT satellite. The first
+column contains the revolution number of the GEOSAT satellite tracked by the
+radar. The second column shows the estimate of the azimuth misalignment
+(AMIS), and the third column notes the elevation bias errors (EBIAS) (expressed
+in mils). The range bias (in feet), azimuth zero set error, and the antenna droop
+(expressed in mils) appear in the fourth through sixth columns. Run sigmas
+(SIGA, SIGE, and SIGR) in the last three columns are indicative of random errors
+or trends in the data. The mean and standard deviation at the bottom of the RPM
+table represent the mean of the nine passes and the variability for these passes.
+Results using the ORACLE software are in the middle table.
+
+The table on the right shows the differences between the errors as
+estimated by the two techniques. The mean value in this table provides the mean
+of the differences for each parameter. The standard deviation provides an
+indication of the variability of these differences. Results indicate that ORACLE
+does « fair job of estimating azimuth misalignment, elevation bias, and droop.
+While the mean for range bias is only -9 feet, the standard deviation of 35 feet
+
+A-2
+
+
+
+--- Page 32 ---
+points out that the range bias estimates are inconsistent. In the case of azimuth
+encoder bias (AZERQ), the estimate is consistently poor with a mean difference of
+-0.32 mils and a standard deviation of 0.08 mils.
+
+Information in the third table is also included as part of table A-2, along
+with results from several other radars. The mean snd standard deviation (1
+sigma) values at the bottom of table A-2 provide an excellent comparison with
+RPM for elevation bias and droop, a fair comparison for azimuth misalignment
+and a poor comparison for range and azimuth biases. Data for other radars which
+appear in table A-2 are included in tables A-3 through A-7.
+
+Significantly more data was collected for this study. Only that data
+collected where the radar tracked in the Normal/Plunge mode is included here. In
+collecting data in this fashion, the radar operator tracks the first half of the pass
+in normal mode, then drops track at the point of closest approach (PCA) and
+switches to plunge mode for the remainder of the pass. This mode is used when
+the maximum anticipated elevation angle during the pass exceeds 65°. (NOTE:
+The normal/plunge mode refers to the position of the antenna. The antenna is
+between 0 and 90° elevation in the normal mode and between 90 and 180° in the
+plunge mode.) Radar operators are requested to track in the normal mode if the
+maximum expected elevation angle is less than 65°. Passes are not selected for
+calibration tracks unless the elevation angle is expected to reach 45° or more at
+PCA. Estimates for azimuth misalignment and azimuth bias are improved by
+tracking in the normal/plunge mode.
+
+Results for the normal only tracks are not included, because the ORACLE
+results were significantly poorer as compared to RPM. If ORACLE is used, it is
+highly recommended that track data be collected in the normal/plunge for best
+results.
+
+The ORACLE has been known to estimate errors which are unreasonable as
+evident in the tables included here for azimuth bias. The program is known to
+assign errors to incorrect areas. For example, in appendix B (figures B-17 and
+B-17A) an error, known to exist in range, was plotted as an error in range rate.
+The range error in this case went undetected by ORACLE.
+
+
+
+--- Page 33 ---
+nt ne i we ie ae ae ‘ we we aaas
+
+i 1 we we ive we & we wre T we we we we r-4 i
+
+i t we We we ue t we a Ld ae we te ae « se te La oe coe she we « ar ae Avan :
+
+| |
+or ae we z we aw tik ur we tir ae € we we re we a ae we eae :
+ne 6 oe we t we te tie ar r ne er € sue bi] ae we x ut ue wt fl
+oe 6wt we ar & ne me er le ir ar ge é es oe are we tir ar ae ts 4 i
+we me we € mm we ar ne . ar ue £ we we ir se Re uni
+wt mt ae v we we ale kr lit we L we we ue ze x ner ae elt |
+wt we we we ’ we we vit ie Fr Ve we 3 me re ie sre re ore ae ut i
+er be ne we t we we ive wr = ae . ur Ld te oe ue ee Ir ua we sere a
+nt 0 he we , av uw ig we - ms ae , we we we ae a se ste wat
+
+| or be ne we @ we we cit ar + wr ee r oo te he a = ar xr Thee
+
+i —e —— st eT — —— eS
+wR mn vou now oa SM I ot =a Ee VORA cond «Cla7y «YM fv RH won 1O8 vos wOOwd «ONNZY «SYM SYZ OSIM won ATA
+
+NAA TTI slysni rDvseO Ssiven hal
+
+A~4
+
+
+--- Page 34 ---
+0.01
+
+0.02
+0.04
+0.01
+0.04
+0.03
+0.05
+0.01
+0,03
+0.00
+0.03
+
+0.00
+0.02
+0.01
+
+RBIAS AZERO DROOP FPS-16 #1
+
+3.00
+29.00
+12.00
+=2.00
+106.00
+120.00
+61.00
+105.00
+8.00
+25,00
+219,00
+23.00
+6.00
+
+2.00
+-13.00
+137.00
+148.00
+
+ce
+
+0.16.
+016
+0.17
+0.16
+
+0.09
+0.17
+02S
+MAS
+AAS
+0.17
+0.12
+024
+
+0,03
+
+0.03
+0.14
+AS
+A012
+0.14
+0.10
+0.19
+0.10
+
+0.00
+
+1.16
+0.28
+0.08
+
+aera
+
+0.006 «0.003 0.120 -0.088 -0.012 MEAN (MILS)
+
+0.041 0.019
+
+52.966
+
+0.221
+
+es
+Be
+
+6.03
+0.00
+
+0.02
+0.03
+0.03
+0.05 FPS-16 #2
+0.03
+0.04
+0.00
+0.00
+0.03
+0.02
+0.02
+0.02
+
+0,01 HAIR MIPIR
+0.01
+0.01
+0.01
+0.03
+0.00
+
+0.01
+0.01
+0.03
+0.00
+0.02 FPQ-14 MIPIR
+
+0.05
+0.03
+
+0,020 STD (MILS)
+
+
+
+--- Page 35 ---
+ue
+we
+
+we ; we
+ar ur 4 ar we er
+
+8
+
+ae
+
+we
+
+we
+
+«ee
+
+at
+
+ae
+tr ar we
+ie we ae
+oe ave ae
+ne ue me pod)
+ar ere ne we
+ae we ole ore ne re
+
+or we i ow oe sve i ue 8
+we oe we ome we
+
+we owt r a we we
+we we : or re ae one
+we owe oe owe we : wr oe
+we 0 owe " wo : or
+we owe ote a ae - oe ee oe
+wee Le we oe ue ue oF
+ue owt tt we se ne a 2 ar)
+we owe ore a oe ote) ole
+we ome ute wee a
+we oe ro owe oi mom oe we
+wee oe we owe woe out
+
+—_™ pe] vos wow «ONY Tye svn tty 3S me vos eon ORV mise DV WoO 205 vor d00wd «-ON3ZY «SVN SVM SINV AOR ATE
+
+me
+te
+we
+we
+ne
+woe
+
+oe
+Ke
+Re
+ne ne
+
+SSRSRSRERER TET
+
+“a
+a
+nr
+Lo
+ue
+e
++
+«
+Pa
+B
+Ld
+=“
+r
+oe
+ae
+
+
+
+--- Page 36 ---
+=e 0h UCU Oe env s SVM Sv NY
+
+
+
+--- Page 37 ---
+igs
+™
+oe
+we
+we
+ms
+™
+we
+
+
+
+--- Page 38 ---
+we we me we
+we we we ae rt t wo
+
+we
+ae
+
+we ae
+a we
+ae we
+we se
+see ar
+se se
+
+ae
+me ae
+
+wre are ae
+we ue er we me Fo
+ae we ue ave we
+we ue rie me we
+ele ae at ere awe
+re we sor ore oe we
+ere ave ne sve wo
+. ue we ue wre fee we
+sve we ur a a ers eae ne tre ao
+ere we Ur c- me we se xe ne ove he me on
+eee ——— es ee a
+
+wes we OVotE coms Naz SVE SVMS SI
+
+é
+
+ae ste ua
+ae ae we
+ae nr
+
+ue we oF
+
+at ne
+
+ste we ut
+ie ere te
+we we ar
+
+FSSPSF TESS Fs
+
+sins rpvac
+
+
+
+--- Page 39 ---
+Hl
+q
+
+6 we m ae ue 4 ae
+z Loy we ar re we Se
+
+t sve me ne ue al tee
+€ om ue awe we ae ne
+t we me re oT - we
+
+ave
+ne
+we
+
+ws we OVO COON CONEY ONY SVT OSM
+
+T we me
+£ we ee
+La se soe
+& we we
+s we te
+ws DoH vou
+
+dOOK ONTZY SVAN SVvIEE
+
+ASCE
+
+tere
+
+OH ATE
+
+
+--- Page 40 ---
+APPENDIX B
+
+RADAR SYSTEMS ERRORS DETECTED
+BY TRACKING SATELLITES
+
+
+
+--- Page 41 ---
+This appendix describes errors detected as a result of tracking satellites.
+While much of the information presented here ig based on the experience at the
+Air Force Western Test Range (WTR), operated by the 30th Space Wing, some
+information was made available from other test ranges. While the number of
+errors presented here are small, compared to those detected, enough information
+is provided to show the benefits derived by tracking a calibration satellite.
+
+Description of RPM Plots
+
+A detailed description of the first four graphs, produced by the RPM
+software, provides an introduction to better understand the graphical information
+which follows. The graphs show data which should be expected for a radar which
+is operating normally.
+
+Normal Range Data from FPQ-6
+
+Figure B-1 shows RPM range tracking results from the FPQ-6 radar. The
+noise level is low and trends are not evident, (The majority of the samples are
+within plus and minus 2 feet.) This is an example of a radar operating normally.
+Time, on the X axis, is in seconds. Zero on this scale represents the starting time
+as selected by the analyst. This time could be horizon time, but it usually
+coincides with the time the radar reaches 15° in elevation. The range error, on
+the Y axis, is scaled in feet. The standard used to determine range error is the
+precise ephemeris data derived from the Doppler tracking network. Radar data
+versus ephemeris is plotted at 2 samples per second in this example. The radar
+data is unfiltered. While some points may be edited, the data is not smoothed.
+Since the plot is compressed to cover a page, several points are plotted in a
+column. The asterisk is used as a plotting symbol prior to point of closest
+approach (PCA) and the plus sign is used after this point. The letter "P" is used
+to replace one of these symbols if the radar is tracking in the plunge mode. An
+“E" indicates that the data point was edited for purposes of estimating the radar
+errors, but it is not edited from the plot. Any range bias is removed before
+plotting. This bias is listed by the program and used by the analyst in evaluating
+the radar. Azimuth, elevation, and range appear at the bottom of the page for
+Acquisition of Signal (AOS), PCA, and Loss of Signal (LOS) times to provide
+information concerning pass geometry. Deviation from the center (zero error) in
+this example is almost entirely because of noise or random errors.
+
+Normal Azimuth Data for FPQ-6
+
+Azimuth data from the same radar is displayed in figure B-2. For angles,
+the Y axis scaling is in mils. With this exception, the comments concerning the
+plot in the above paragraph applies here. This is an example of a well behaved
+radar with low angle noise level and no trends evident in the plot.
+
+Be
+
+
+--- Page 42 ---
+Normal Elevation Data for FPQ-6
+
+Elevation data from the same radar are shown in figure B-3. Noise content
+is low with no noticeable trends.
+
+Normal Rate Data for FPQ-6
+
+Figure B-4 is used to illustrate data from the same radar. This is an
+example of radial velocity data derived from one of the many coherent radars used
+at the WTR. Range rate, also referred to as Rdot, errors are in feet per second.
+This graph does indicate a problem. Random errors are almost twice as great as
+they should be as compared with other range rate systems used at the WTR.
+
+Azimuth Misali: ent Error 16
+
+An example of azimuth misalignment at an FPS-16 radar is displayed in
+figure B-5. In this case the RF feed was realigned to correct the error. Note that
+this error becomes very large at higher elevation angles (refer to 286 seconds).
+Therefore, it is easily detected in satellite track data provided the analysis
+software used is capable of solving for azimuth misalignment and not just azimuth
+bias. The RPM solves for both. The radar initially tracked in plunge and
+switched to normal near PCA, The magnitude of the error was 0.42 mils. The
+sign of the error changes when in the plunge mode. Figure B-5A shows the data
+after the correction for 0.42 mils was made. A dynamic lag error (caused by
+acceleration) was masked in figure B-5. This error was revealed after the azimuth
+misalignment error was removed. It is clearly evident in figure B-5A.
+
+Droop Error at_ FPQ-6
+
+Figure 6 shows a large antenna droop error which came as a surprise after
+an upgrade to the RF feed was made at this MIPIR (FPQ-6) radar. Prior to this
+time, droop was consistent and very small. Similar results were noted at all other
+radars where this modification was subsequently installed. The magnitude of this
+error varies between -0.29 mil at the horizon to 0 at 90° elevation. Since the
+second part of the track was made in plunge, the error continues to increase after
+PCA. In a normal track, the error would have decreased after PCA to -0.29 mil.
+Figure B-6A shows the elevation data after correction for the error estimated by
+the RPM software was applied. This error is present in all MIPIR, FPS-16, and
+MPS-36 radars.
+
+Velocity Sensitive Range Rate Error (MPS-36)
+The error presented in figure B-7 was observed several times prior to being
+
+corrected. This is range-rate data from an MPS-36 radar located at Pillar Point
+Air Force Station. Data are usable only when velocity is within +16,000 feet per
+
+B-3
+
+
+--- Page 43 ---
+second and totally unusable outside of this range. After correction, this problem
+reoccurred more than 1 year later. This problem could only be observed while
+tracking satellites and on launch operations from Vandenberg Air Force Base.
+
+Doppler Design Error (HATR)
+
+The error in figure B-8 was detected after the Digital Velocity Extraction
+System (DVES) was installed at the Vandenberg Air Force Base HAIR. It was the
+result of a design error. This type of problem appeared in the original range-rate
+system referred to as the Coherent Signal Processor (CSP). Unless it is corrected,
+the data is unusable. The CSP was unusable for years until the error was
+identified through satellite tracking.
+
+Angle System Oscillation (MPS-36) Azimuth and Elevation
+
+Oscillatory problems in the angle system at a MPS-36 radar are shown in
+figures B-9 (azimuth) and B-9A (elevation). Problems were corrected and verified
+by a subsequent pass of the GEOS satellite.
+
+Intermittent Azimuth Bits (TPQ-18)
+
+An intermittent condition affecting azimuth data at the Vandenberg Air
+Force Base TPQ-18 radar appears in figures B-10, B-10A, and B-10B. Two seta of
+data, spaced approximately 0.2 mils apart, are shown here. It was believed that
+this problem, caused by a missing bit (0.195 mil) had been eliminated, but it
+appeared 17 days later (see figure B-10A). After being noted a third time (see
+figure B-10B), some 2 months later, the problem was finally fixed by changing the
+azimuth encoder.
+
+Digital System Error (FPS-16, HATR, TPQ-18 Radars)
+
+Digital data problems have been detected on numerous occasions. Figure
+B-11 shows a missing bit at a Vandenberg FPS-16 radar. The bit represents
+11.25° in elevation. When the bit should be present in the digital data, elevation
+appears to be 11.25° lower than it really is, although it does not appear on this
+plot because of the scale used. Figure B-11A shows a digital problem at the HAIR.
+In this case the 0.39 mil bit is missing. Figure B-11B shows the 7.81 yard bit to
+be missing at the Vandenberg TPQ-18 radar.
+
+Range Error Caused by Tuning Kokee Park FPS-16)
+
+All errors are not caused by equipment. Figure B-12 shows a range error
+caused by tuning while tracking at the Kokee Park FPS-16 radar. Site procedures
+were changed after observing this problem at other radars. Through routine satel-
+lite tracking operations, radar operators have become aware of the effects caused
+by their actions. Examples like these are rarely seen at the WTR radars today.
+
+B4
+
+
+
+--- Page 44 ---
+Azimuth Misali ent Error (Hill Air Force Base MPS-36
+
+Multiple problems were detected during one track of the RADCAL at the
+MPS-36 radar operated by the Air Force at Hill Air Force Base. Figure B-13
+contains evidence of a large azimuth misalignment error. After correcting for this
+error (refer to figure B-13A), some small trends are still present.
+
+Unusually Large Droop Error (Hill MPS-36)
+
+A very large antenna droop error (approximately 1.0 mil) is evident in the
+Hill Air Force Base MPS-36, This error is shown in figure B-14. Figure B-14A
+indicates that, after data is corrected for droop, other errors still exist. While
+droop is always expected, the error in this system is unusually large indicating a
+possible hardware integrity problem.
+
+Range Problem and Encoder Nonlinearity (Fort Huachuca FPS-16)
+
+Figure B-15 indicates some type of range problem at an FPS-16 operated at
+Fort Huachuca. Data were much improved during a track made 5 days later (see
+figure B-15A) but some trending still exists. A problem with elevation encoder
+linearity can be observed at this radar in figure B-16. This problem, which was
+caused by a faulty coupler used in the 16-speed encoder system, has been seen on
+numerous occasions at several test range radars using 16 speed encoder gearing in
+the past.
+
+Example of Errors Produced by ORACLE Software
+
+Figures B-17 and B-17A show a range error detected at the Vandenberg
+HAIR. In addition, they contain errors which can be made using ORACLE
+software. In this case, an obvious range trend exists in the RPM plot at the top of
+figure B-17, The ORACLE plot at the bottom does not reveal the problem;
+however, ORACLE shows a range-rate error during this time at the bottom of
+figure B-17A while RPM confirms that no such error exists. This example
+illustrates the need for a standard obtained independent of radar data.
+
+Survey Errors Detected by Satellite Track
+
+Satellite tracking data has detected survey errors at various times. Figure
+B-18 shows range data from an FPS-16 radar at Fort Huachuca where a site
+survey error existed. Data was reprocessed after a correction was made for the
+error. The results are in figure B-18A. Survey errors have been detected at the
+Kaena Point radar in Hawaii and the FPQ-6 radar at Pillar Point in the past. At
+Kaena Point, numerous passes with range trends and biases were studied to
+identify the error. The site was eventually resurveyed before the exact cause
+could be determined.
+
+B-5
+
+
+--- Page 45 ---
+Range Machine Problem (Point Mugu FPS-16)
+
+Figures B-19 and B-19A show errors produced, on two different days, by an
+impreperly operating range machine at one of the Point Mugu FPS-16 radars.
+The machine had been recently installed when the problem was detected by a
+RADCAL track.
+
+Timing Problems Identified After Modification (FPQ-6)
+
+Figures B-20 and B-20A provide an example of what can happen when a
+modification is made at a radar site. This problem was totally unexpected and
+could not be detected without tracking a satellite or some other dynamic target
+moving at high velocity. A modification installed at the Pillar Point FPQ-6 radar
+resulted in time tagging errors of 12.5 milliseconds causing the elevation (see
+figure B-20) and range (see figure B-20A) trends apparent in these figures.
+
+Nth Time Range Problem (Kokee Park FPS-16)
+
+Figure B-21 shows a problem at the Kokee Park FPS-16 which occurred
+several years ago. It reoccurred more than once, and it can only be observed by
+tracking satellites and launches from Vandenberg Air Force Base. The problem
+appeared at intervals of 512 miles near the interference region. It was eliminated
+by repeatedly making changes at the radar and tracking satellites until it was no
+longer noticeable. The range error in this figure appears at 1024 and 512 miles as
+the GEOS satellite was inbound and at these same points when outbound.
+
+Range Rate Problem After DLM (TPQ-18)
+
+Figure B-22 shows a problem which appeared after a Depot Level
+Maintenance (DLM) period. The DLM personnel replaced a module in the range-
+rate system, which had previously been modified to eliminate a problem (refer to
+figure B-8) with a standard off the shelf version of this card.
+
+Side Lobe Detection Software Not Used (FPQ-14)
+
+The plots in figure B-23 and B-23A are scaled to 40 mils peak (normally 1.0
+mil) to show a side lobe track at the Kaena Point FPQ-14 radar. The radar
+tracked side lobe after PCA. The RF feed design used at this radar is prone to
+side lobe track and special software was installed to verify main lobe track.
+
+Examples of Errors from a Historical Data Base
+
+Many of the problems experienced when using satellites are not graphed.
+They were found by observing changes from nominal. The list on the following
+pages provide additional examples of what can be accomplished by routinely
+tracking satellites. This list was compiled by extracting information from a series
+
+B-6
+
+
+
+--- Page 46 ---
+of historical monthly reports covering a 3-year period (1982 to 1985). During this
+time period, the ephemeris data, used as the standard to compare the radar data
+was often unavailable for 30 to 40 days. By the time errors were detected, launch
+data was often affected. To ensure quality radar data, tracking must be
+accomplished often and ephemeris data must be available within a few days.
+
+January 1982
+
+March 1982
+
+May 1982
+
+May 1982
+
+dune 1982
+
+August 1982
+August 1982
+
+September 1982
+
+September 1982
+September 1982
+
+October 1982
+
+Significant increase in range bias’ from radar 023001 and
+023002.
+
+Large (-0.9 mil) bias seen in FPS-16 #2 satellite tracking
+operation was believed to be caused by defective waveguide
+switch. Repaired waveguide shutter and eliminated problem.
+
+Large misalignment (-0.49 mil) with Non Coho beacon tracking
+conditions. Error varies with frequency.
+
+100 mil azimuth and elevation error at the TPQ-18.
+Excessive angle bias variability for FPS-16 #2 caused by
+problem with defective RF feed retaining hardware (broken
+feed horn bracket), Repairs made.
+
+Large bias in range rate (-0.65 ft/sec) identified at FPQ-6.
+Fixed at site.
+
+MPS-36 exhibiting large angle bias errors which are indicative
+of feed alignment problem. Errors are frequency sensitive.
+Site to realign feed system in August 1982.
+
+FPS-16 #2 exhibited large elevation bias errors, Problem with
+feed may still exist.
+
++5.0 mil azimuth trend FPS-16 #1
++1.5 mil azimuth trend FPS-16 #2
+
+Large angle oscillations, peak amplitude exceeded 1 mil at
+MPS-36.
+
+Elevation bias variability excessive for FPQ-14.
+A 1 hour, 8 minute timing jump identified at TPQ-18.
+
+Three of five satellite tracks show 192,000 foot range bit as
+intermittent at TPQ-18.
+
+B-7
+
+
+--- Page 47 ---
+August 1983
+
+September 1983
+
+January 1984
+
+April 1984
+
+July 1984
+
+July 1984
+
+October 1984
+
+January 1985
+
+Large azimuth bias (0.64 mils) discovered at the MPS-36 after
+DLM. Site was not aware DLM team had done anything to
+disturb the encoder. Observed from August through October
+1983 caused by delays in receipt of DMA ephemeris.
+
+Elevation bias of -0.38 mils in FPS-16 #2 after encoder change.
+Observed from September through December 1983. Caused by
+delays in receipt of DMA ephemeris. New procedure using
+optical methods developed to reduce size of bias in future.
+
+Tape errors on four of six tapes (collected during the last
+quarter 1983) from TPQ-18. Depot level maintenance
+performed on tape units.
+
+Range bias of -60 ft at FPS-16 #1. Eliminated by recalibration
+of range calibrator.
+
+Negative elevation bias of -0.3 to -0.5 mils noted on launch
+operations for FPS-16 #1. Unable to identify problem because
+of delays in ephemeris.
+
+Degraded FPS-16 #2 angle data evident in several satellite
+tracks, Biases are large and inconsistent; high noise content
+and trends evident since January but not noticed until May.
+Caused by delays in receipt of DMA ephemeris.
+
+Range rate data unusable since January 1984 at TPQ-18. Not
+noticed because of delays in receipt of DMA ephemeris.
+
+High incidence of tape errors from TPQ-18. Data unusable.
+Problem isolated and fixed at site.
+
+Intermittent error of 180° bit in elevation for FPS-16 #1.
+
+Radar 213001 developed range error of 68,959,988 feet which
+lasted for 1 minute, 58 seconds. Problem continued until LOS
+at range zone. Occurred in two satellite operations.
+
+Excessive range bias variability noted in TPQ-18.
+
+Apparent timing error of 1250 microseconds evident from Pillar
+Point radars during Peacekeeper operations only. July 1985
+Autonetics announced that they believe guidance or launch site
+survey error may be cause of problem. No errors observed in
+satellite tracks for same periods. Later found that Autonetics
+used incorrect launch coordinates for several Peacekeepers.
+
+B-8
+
+
+
+--- Page 48 ---
+12 March 1985
+31 March 1985
+
+July 1985
+
+July 1985
+
+21 June 1985
+
+November 1985
+
+Negative shift in range bias observed at FPS-16 #2.
+GEOSAT Satellite launched from Vandenberg Air Force Base.
+
+FPS-16 #2 RF feed changed engineering/site working angle
+stability problem. Erratic nature of problem makes it difficult
+to isolate.
+
+TPQ-18 range rate data continues to be unusable.
+
+A compatibility problem with the reference orbits for the
+GEOSAT satellite furnished by Naval Surface Weapons Center
+and radar site locations has been identified. Range trends
+have been noted in GEOSAT tracking data from all radars.
+The trends are always positive going when the satellite passes
+by the radar on the west side and negative going when it
+passes on the east side. The size of the trend is inversely
+proportional to the maximum elevation angle during the pass
+with the maximum amplitude equal to 7 ft. The NSWC was
+queried concerning the earth model being used to develop
+reference orbits. The NSWC had changed to WGS-84 and was
+no longer using NWL-9D which had been used in the past. We
+are attempting to obtain site coordinates in the WGS-84 system
+and will reprocess data. It is doubtful that the change will
+affect angle results but the range biases being observed at all
+radars may decrease. (Ephemeris data service is outstanding;
+it is delivered within 7 days.)
+
+Angle noise problem noted at FPS-16 #2 for past several
+months has been eliminated. The cause was found to be poor
+grounding. Bias variability is improved.
+
+TPQ-18 range rate problem evident since April report is
+resolved. (The CSP system was subsequently modified in
+October 1985).
+
+Angle sigma increased at FPS-16 #2 after a C-band/S-band feed
+was installed 21 August 1985. (Elevation bias changed from
+-0.2 to +0.7 mils.) Engineering subsequently replaced feed with
+original C-band feed on 12 November.
+
+Range bias more negative at FPS-16 #2 (as compared to other
+radars on GEQSAT). Range calibrator recalibrated (bias
+changed from -110 to -55 feet). Range calibrator procedures
+rewritten. Improvement evident since 22 November.
+
+B-9
+
+
+
+--- Page 49 ---
+November 1985
+
+December 1985
+
+January 1986
+
+February 1986
+
+Summary
+
+Range bias variability high at TPQ-18 radar. Range calibrator
+recalibrated.
+
+Angle bias variability excessive at Pillar Point FPS-16. It is
+believed to be caused by dents and a loose screen on the
+antenna reflector. Antenna was replaced on 30 October. Since
+the new antenna was installed in January 1986, the angie bias
+variability has improved at Pillar Point FPS-16.
+
+Range problem at FPQ-6 detected by large range error on 1
+November track. Site investigated and problem eliminated
+after 29 November.
+
+Begin using WGS-84 site coordinates.
+
+Time bias shift noted since 19 September 1985 from all radars.
+The change was from approximately 0.3 to 1.7 milliseconds. It
+‘was determined that when the satellite was tracked while it
+was northbound, the time bias was small. The 19 September
+pass was the first of several south bound passes. New WGS-84
+site coordinates obtained and data reprocessed. Time biases
+decreased. (Reduction in range and range rate trends also
+noted). Expect further reductions in biases and trends when
+DMA issues final WGS-84 coordinates.
+
+The RF feed changed at FPS-16 #2 December 1985, but since
+26 January, DLM little data available.
+
+While the above list covers a small period, it provides several examples to
+show problems discovered as a result of tracking satellites. Many of these
+problems would have degraded data from launch operations if not detected and
+
+eliminated.
+
+B-10
+
+
+
+--- Page 50 ---
+*S-OdJ 10} Byeg osuey [euUAION ‘T-gq BaN3L7
+
+L'2999 8 (ag
+ist 3) (530)
+s'est w (93a)
+Sov ZOOELZ 3LIS"S46b “2 © ava’ssozzteO"Zez2 AaU' S656 “ON GO
+(238)0°OYZ22 FIWEL O83Z1 (235) BWIL SA (13) S39N3¥3dd10 3ONWE o°0zt22512
+O00°6EY LbY"ZOY ELOSOE OSZ~6ZE L99°26Z COO"HSZ OOS*4IZ LIG'ZBL FEEL OSZ°EOL Zee FBs"9s 000°
+
+Pine tt)
+SSF995
+
+ove
+
+isd esSedeeegaeae
+
+tote + tel ecere seal tot tte] te
+
+PEELED EDELERES ESET E EEE ESEDEFSE PEEPS ESSES PLES SES POSE EEE See BE EES BORER ES BUR EEE EER EB EGE REEU EEE UES:
+44a 4 44s seneee eee te
+
+YEO OrVNOWOeNOBVKN NOD
+
+S288888 SSS 8E88SEERE8EEE2E8E8528255535989852288228
+PISS SR RAR RRA ANAS SES
+
+gvurNooD
+
+“Ob s4 "92 “OE , . “St . “Le
+“B2 “of 4 "2s ° “62 “96 * “éll “22h °
+“POZO6ES “OSIN7S “FELREG “2OGYSFY “EL69ZZ7 “SZEDLLY “ZeZOLY “OISLL9? “6xZ7BZ7 “9S9B9ZS *
+
+S$183H3Hd3 ¥32dd00 1¥301
+(9-Bdd Wyjog JBIId) F1gHVX? TwIOvE 438¥dHOIn JWOOW NYEDONd Kade
+
+
+
+--- Page 51 ---
+'9-Ddd 103 BIE YNUyZY JeULION "g-g ENS
+
+ver bens (a
+
+13 oO" Sh) 2 (330)
+
+size tls stat ¥ (O30) ; , ;
+
+$07 he soy ZOOEIZ TLIS'Hssk ‘2 «= AVO"RENZETBO'zELZ AaN'Sét6 “ON 40
+(pas O° OrZLL FBM1L ONIZE (338) SaiL SA (STI) S3IN3ERII10 BLOMIZY O°ozt zz
+
+OOOéEeS «ZIN'2Oy «= KENSPE «OSZ*SZE | «= 299ZEZCWOTGSE «= OOS"EIZ ZIG *TML REE *ONL «OSL "SOL | Z9N EL £a5'9t oaa
+
+:
+
+B-12
+
+“2e08) “26290 “OZ0S1 “9USeh “GPE6 “922s “929 “OULe- “6lfR- “OVGLL- « 'E@yPL- = “OZE9L-  O2RAI-
+. “él "ee “92 “OL “€€ "9E at “1 “22 “se “6h “sh 3
+
+“24 “2s “$9 . . “POL “6ll “22 “SSL “eek ¥
+1OZ0S6S "DSISOS “SELGEOY “ZOQMYY “6LOHZZ” “SLIDLLY “ZOLOULY “OISELYy “OrerOey “9SrE9ZzS “SMREESS “E2bz979 ¥
+
+Siejwied) w31dd0d WIC)
+utodg I IQM¥XS WIGS wJ8¥dhOIn 31NGOX W¥eDOad Hdd
+
+
+
+--- Page 52 ---
+(938)0°0¥222 2311 083721
+
+Ooo"6ey = Lbyzhy LEB°SHE OS2"6zE
+
+BI 3359303] + 443534743 0 494444
+
+‘Odd Joy byVq UOFAOTY [eULION “g-q Candy y
+
+2999 4 GD
+bSt a (930)
+Seeb ¥ (930)
+‘sov ZOOSIZ BLIS*s66L ‘2 AVA’ RE9ZZFOO’ZB2Z ARN’SEE6 “ON dO
+
+(338) SHIL SA (STIR) $39N34344)0 NOLLYAITS Oroz 22542
+
+299°262SBN"9SZ = HOSS AEG ZBL CEEEOVL §=OSL*OOL «LIL EL £8S°9E cot
+
+“0619095
+
+"ZOR7697 = 6ES9ZZY = “SLEGLLY “272057 = “ONSIL YY
+
+. “9 . . . “€2 “él
+*6Z . . “22h "SEL .
+. . “6929029 “PS"e97S “E9ESEES “EZIzF79
+
+q
+3
+¥
+tL
+
+S1¥2H3xd3 Y3I1dd00 1¥201
+
+(9-Ddj JUlOd 3e1}Id)  JidwwxI IwIGvE nAB¥dROJn JING H¥s90Ud Wd¥
+
+
+
+--- Page 53 ---
+(a3s)0°OreL~ taMLL Owazi
+
+coo'sks LIN ZOy «LER STE | -OSZ™AZE
+
+ee ee
++
+
+444s.
+tee eet Shee
+
+ie th + Feb F44e FEEEEEE OF + tbe
+
++ at tte + + + +t *
+
+ooh tet Sg +
+
++
+ana
+
+‘o-Ddd 40} ByEq OFeY OBuBY JeuION +F-q amBLy
+
+(930)
+ZOOEIZ FLIS*s8Sh *Z
+
+(335) SMEG SA (935/12) S30NdNRd 10 31¥a JOKVE
+g90'9sz eos" Giz 2t6°ZBE | EEE'SPL |= OSL" OR
+
+29b°S2
+
+a¥a'osozzrao’2es2 ARE'S6ES “ON WO
+
+702! 22742
+se5°9E 000°
+
++ af tee
+meen en +
+
+aes
+.
+
+J alee
+ee se
+
+aes
+
+e+
+»
+
+“
+
+I * eT
+sues
+
+he) | a et
+a] eee we] wwe oe
+. = uae
+
+oe .
+
+as
+
+Bo
+
+d6lot
+
+Re
+“£02086S
+
+"OZ05
+“22
+
+“ok
+
+“OS1909S
+
+“9eset
+“92
+
+“27
+“eezeee)
+
+: “fe
+“LILEZ9F
+
+“200769
+
+*OLbee
+“SE
+
+“%
+“esloaky
+
+S1a3BM3Hd3 WIIddON 1¥I01
+(g-Bdd WO JF1I1d)  FIAHVRI TWICE
+
+“6ise-
+“LE
+
+“pot .
+“OESLLYY = "S929RL
+
+*6E6922%  SZIOLLY
+
+Pe
+“St
+
+“wel v
+“S2hZ9e
+
+*02594-
+“él
+“Sh
+
+“9SyR9ZS = “e9Esses
+
+waa¥dWOJu SUOOH W¥HDOd Hdd
+
+
+
+--- Page 54 ---
+“(9T-SdA) Jo11y JueUTUs TEST YNUZY *g-q omsry
+
+2°9989 ° ; up
+Ven : 1930)
+
+oet2 ‘ . 1930)
+
+507 KOOLIZ 3LIS’SBGI “96Z AVO'SESS FEO'PIZe AdU'SPOS ¢
+
+3HIL SA (STIWE S39N3833510 HIMWIZY
+
+osc” Ses ONS tiv | =6OSL'b2e =O ZGE OSS HEE =O 9Z_—OGe GEZ «000 161 Ss Ose” cv 00S °S6 OS2 ey
+70707 9993933d--- nono
+2 Idddd.d
+3333dddd.d
+333ddd. d
+
+ddddi d
+ddddddd d
+d .ddddd d.d .
+ddddd ddddddd dd dd. d  . dd d dddd 33 3 Or"
+d-d-dd-dddd- dddddd-dddd-dddddd-d: 0o8"
+» dd dddddddddddddd.ddddd dd dd deddcidd 33310%°
+dd dd d.ddddddddddddd ddddddd ddddddd.dd 3 33333 076°
+ddd .d dd dddddddddddd dd ddddddd ddd33 3333 097°
+-do dd d.ddd diddd.dddd dddddd 33 33. Ove’
+d- -~-d-ddddd-dddd----d-ddd--33-333- OOv
+d dd.d dd d. 3333 333 O%
+d ddd ddd 33333 3 O2C"
+ad a ddd d 333 3 082°
+
+3} oo0e #90 © © ©. oe &
+oe Cray er tt oe et eS od tae
+J eoereeoseons © 20h Febeeet
+OO 0 HOOF & OOOOH FOFOD OHOTEEEE ©
+OO O FOO $F SOOO FF, F OOO SEdEEEDEOE
+SOFE FO FORDETEEO OFEEEEH Ot
+PEPPOF RDO Hmmm OHH FMR OHEESEEOETE
+o, © & F908 C00, 009 Steese © .
+oo, oF > 2 © & 4, Be0R8900, .
+. . . o oOo 2449 .
+.
+
+82
+
+£33828
+
+Sa58383
+
+. . ° ooee ee
+err ee Se Pe? i ee
+© o00see . .
+.oe07 J, .
+eeoe3, .
+: : - 90003 | : : : : :
+
+aeec nen net nsec ster e ene w enna ten nnn anni a6 360099999 I9IIIIT J---- =n een nen ee een nnn ne lence scene denen eee leceen eee
+
+5
+
+1
+
+B
+
+
+--- Page 55 ---
+(9l-Sda) Aoxy WoUUBTesTA YINMZY "YO" OANBpA
+
+(_gur
+19390)
+19301
+WOOLI2 MISSI “92 AVO'SSS FAO WIZE AW SHES
+
+SHIA SA (STII = SWAGIS3Y HiMHiZy¥
+O67 62S 00S ZLe) «OGL &2y) 00D ZBE--«*OSZ WEE «= 0G 9BZ GL BLZ =O tb OS? Cri OOS Sb OSi ib
+
+d.
+Pernt Sete Pe ee semen cere eeeweeed = dd=- dddd=----733-3
+36 oF, * ,* 4 .* 4 ' 33 . dd. ddd .d d ed 9 3.
+22 ores eo0ee © oe eee  & Feee Oth Ft . ddd d ddd dddd did dddd.dd3_3 93 3
+Jae Foes ee © ae be oonenne eonee ene ane b07 FZ 3° dd. dddd ddddd d.ddddd dd dd dddddddddd 3 33333
+J roeeeeeeseeree % POOH FHHOHHED OOF 2068669099993 Jo d.d dddddddd dddddddddddd ddddddddddddddidddd33 333.
+Jean Oa eee On FORE a er aH ESET EEEE 060 -96- 20999-9996 - 88 - --=--ddddd -ddddddd-dddddddddddddddddd-d-dddd-dddddd~ 33-- 23-~
+Pee ese OOOOH EESEES & FHEEEEDEDE O46 F460 JD YQ . dd ddddddddddddddd dddddd d ddddd.dd d d.d 33 333.
+. FOOe 4 O90 BeEee at seeeseeees © 9 7, . 323ddddddd dddd ds ddd. diddddddddddd do df dd 9999 999
+oe o0eee 6 #0 & 060, © ee oeee + 99 YD - 333d d .dd d ddd .d dod dd ddd ddd 33333 3
+e . & © & oF 4 . *. #03 .9 . _ 333ddd ddd. . dd dddag3]3,
+Fn ag lenge endo e ce cnn ence nbn cen eta n eben ben bnn Janne ar eee anQ) Bdddde tonne eden ace cern erences tenner eden eddnserreote deed
+
+» 33332 . . dd .id
+333 . ° d.
+‘ - 3333 * ‘
+
+a Dt etetieieeneaal
+
+
+
+--- Page 56 ---
+ec ELb Liv O€
+
+*9-Oda 7€ A0IIY doorg: *9-q ean3ty
+
+(1a
+(930)
+1930)
+
+ZOOELZ JLIS*SBHt ‘22 AWO’GESSIFEO’GGEP) ABU’ ZL9£
+#33S1ZHEL SA (STW? S3IN3H3II10 NOELWAZ13
+
+GLe"48€ = CLE PRE =. Z@HZ NOE 8 B02'Si2 49k eet «Gel ezt cao 98 2v0' ey 000
+
+38K Fxsess
+ss SHBTTTEST ASE,
+SESSE STEAL assesses sses
+SRISKESESETESAE gexs x4
+FRELELRETREZ——— Fm mm nnn nn ne
+da : SERTITATT LTS
+
+d RSETEETTTTTS
+ExESESEE BE
+BSERIRTE,
+
+(STIA) Jong of8uy
+
+7
+
+B-
+
+
+--- Page 57 ---
+'S-OdA 78 z011g doorg “yo-g em3py
+
+£76299 f° ¥6S9 WH I1Lgal
+aah 0°68 oS 8632 «1930!
+z°SEe 2°eSt wv 1930F
+
+$01 Wid soy ZOOESS ALIS*SS64 “2% AvO'SESSIFEO’ SSE! ABU‘ 2L9€
+
+BHIL SA ISIN) = STWNOIS3Y NOILWA37
+QGr'ece Liv'Oky § SLE"LOE CLE RE = ZEZNOE —OGT GSE = BOT"GIZ cgi eet GTN Ez E8098 3y0"tr C00"
+
+weer een n ans nt eee ene enone eee a nen nnn nnn ncne a: he i ie es
+
+. . . . d.
+
+. . . ‘ d
+
+: . dd. dd: d qd d sxe x3aeaz
+. d idd dddd dd ddddddddddddddddddddddddddd z at Siegen xessesazzasee.
+
+~-dd-ddd~dddddddddddddddddddddd-ddddddd-dd- dddddddddddddd---d-axsesszazst8- PeITITiTtititetietititiiiiitiittittttit ttt
+dd dddddddddd dd d ddd, SERERESSRSSERERERTERERTTRSRAATTATEIE TRE Saxe 352
+
+(SIDA) Jong a8uy
+
+. *
+. ‘
+
+
+
+--- Page 58 ---
+‘(98-SdW) A0a1g eyeY ESuBY oATTSUEg AMDOTOA “LA OANALA
+
+“$682
+
+a]
+
+“et
+
+vH COOEES ALIS’ COG! “SIZ AVO'SESSIFEO'ESLLE ABN’ ISIS “OM aD
+
+cvs" te cae’ 6ty ee ee --e gaa aoeeeen enna nana nore ecereeenee = 33393533-------------------~---- 33 000°2-
+. . . . . . 3. . « 026"t-
+. . 3 « « Ove"t-
+: : : at : * ose" 6-
+: 2 : 33.-3- a REL nS a - f
+ei i iiibd ean . : : : : 3 . 3 . 3 > 02S" §-
+‘3 ‘oa3 3°03 23 : : : : : : 3: : > ove s—
+: ala 303. 7. : : : : : 3: 343 Saga 3: OfETI-
+. . 323 - 3 3. . ° . . . 2- . RB. 3 + CBZ" I-
+Ean eee ae Sad bl oe = eae
+333 3 laa + Oyo
+30433 -
+
+3
+
+tee o. oo, ooeeee oe oe OH es. . . 8 ®. s.
+ne gen een nahn ddan a tHE ODEO ELSE ER -- 666440 OR BEBE — 8-8 -BEBEE “BEES B—————— BB“ 8-8" BB nnn
++. o¢ 2 OO & CFOFE OFF O04 SOOSFF4SESSRESTERSSSSSESATS SETTTS . asses & & 38 .
+ooo 06, © © OF SESESERERSEBSSSERSSCRESES :
+. .
+
+. : 3. 3.
+a ay end
+333. .
+
+= a. 3.
+
+* 33.
+
+3-33---33-—-3-----3---3-- 000%
+oas/La LOGY
+
+aSSERRegRRRE TERS IEEREIRERIEREETICEE
+
+Dhekelia healed ahaha
+
+
+
+--- Page 59 ---
+‘(AIVE) Jot1g us }s0q tajddoq ‘g-q om3,y
+
+859 2° wie 27199 8 fis
+
+1 Ser os} 3 1930:
+
+5 So sey 199) once 3115 "6861 "902 AVO"SESGIFEO"ZEeZe AIU'LPEL “ON aO
+Wd , . “cgegireo" :
+
+193510°00649 3411 O8IZL . : . . . tr. Hart SO aaduula tive douve
+
+pos'azr S2vaty OSL BSE «GLB BSE OOO LIE GeI"eLe OSZEEZ «GLE “eb1 «= OOSEGL Gza'bit «OGe bz S28" 000°
+
+ween eee ree nae er ene ne emer ee ra ere nme e ener nnn anna n nanan nn et nn nen nnn nn ern news ee en wen eres eenennnn nn HON Z-
+
+wine ee ee ee ee ee en rn ee rr rr a nn nn ne ee eee enenin-- O08" -
+
+B-20
+
+ot .
+eeotees . . . . ‘ ‘ . . . : . se 83 Ove’
++ Fbbeteee + . . . . . . . . . sssasarsaze OZE”
+Steeda aie ae Le halal aa nee e nn --- 9999388 %-88---- OOP”
+: . 39939993. : ' : . : . . . 393939333 . O8r"
+. . 3 333933 . . . 2 . . . 33333 3—t«w + 095°
+: : .33933 : : : : : : 33333 : . 0¥9"
+: : . 393333 . : : : : : ..39393. : . O22"
+on eneene= 9999) --------------------- 009"
+: . : 3333 : : : . . 23333 : . . 088°
+: : : 733 : : : . . 33333 : . » 056°
+. . : . aaa. : : : . 9333. . : + OvO"t
+. . . . 33373. : ‘ . 33333 . . - oft
+soteee lalate eieeeaeiaiatateta” F - baletatadeiattatehet atthe
+. . : . 3333 : :
+' : : : ar | 3, : : 2
+: ' : . . 3333 : 3773 . . . . . 0891
+: : : : : 33333 : 3333 : : : : - OU?
+' . 1 . . . 3339339. 33 3333. . . : : - Ora'l
+: ' : : : : 3333333 0 C~«W . : : : : O26"!
+4vC) SS: 74 | 1 1 “2€8S “GE2- “p9Z9- ZpALt- « "ESRE- — PBOLI- «= S99BI- — “EOLE1-
+SI "Bh "$2 “HE “ee ‘ey at) "LE “0€ "We 161 7$t
+
+veh iget “691 49H “691 “2e4 "On "ek "09 "26 iy ick
+
+2¥91859 "28S618S “I8¥SOIS “OELezyy "vaIZE "IGzezse S950 “89Pb6E__“yeOSISY “weONSIS “SEOz/8S "8II1E99
+
+cm]
+2
+(OFS/Ld) tong Aroop,
+
+Seen eeec ETE Ben
+
+eeu
+
+
+
+--- Page 60 ---
+WMUYZy (98-SdA) WoRETsO wia}shg o[suy “E-— OmNsTY
+
+4° 9706S 0°6962 279622 8 (Lda)
+o7L2 9°89 oct 3 (930)
+9° 222 9° SOf $°92 v (9390)
+
+$01 vo¢ sov ZOOSE ALIS’ 2O6L “OE AVA’ HELL FAO“OLIBE AY’ 206£
+
+3WIL SA (S11) S39NENFdITO@ HLOWTZ¥
+
+ceS°S5y LOL TLY.—OSETZLE.CERETUCE © -Lb6"GRZ —«OOS*942 —EO~LOZ-L9E™SHL OSZHZL CERTZR Abe ty 000"
+do00¢-439993963¢99-6999999-~493~---449~-6-349¢9-99-99—---—-~—--- 999399999999 -dIIFII~dd99II~-- dddd-~--—- mmm”
+‘ toe ‘ + et . d .
+
+' + oF ’ te . 3 od On
+. + ‘ ‘ ’ edd ‘
+d ds ‘
+
+nn prernene rr
+
+eee See tennnnnn Semeeniey © Sennen ey rener toe bmeen to retons
+0 . 333 od
+. « 3 dod
+. + a 3 od
+
+. . + eo + 333.
+
+penn nnn nnn nee ee nnn tee ene
+
++ ‘ . tt 3.
+
+++ + + te 436
+
+‘ +o aae
+
++e e 23
+
+een ten tennessee tenn Jee err ener
+at + . , od
+++ . .
+. « da
++ . . . ad .
+eee eee penne Fan ee nn nnn enn een ene denne mene nerd nd~edenn mene eens nna
+. ao. 3 . . . did . .
+ott a5 . . d did , .
+te 3a os . au de dvd 0 .
+. + . . d did d . *
+faba teen geen wenn ene ene ween nee n ences meted ene cnemn mn nr ewww nnd ecm nwn dane enn
+. da d dds .
+dd dd dda dd e
+‘ de d dds ddd .
+. e dd. d ddd dddd is
+Ja Jenn nnn nnn nnn enn enn iden nn nr nnn nr dann emma enn nr nendand-ndd-d= -
+dd dd die
+dod dd dia
+d did dd
+
+dd dd .
+ddd--~-d-~
+dd add da
+4 add 343
+dd od a3
+. ’ ‘ dd add FF}
+Jo---- ~~ ooo ne on en deen ne nnn ne ne denn nnd a nnn nndde-nnedennnann-3
+. FE}
+. ED
+dd Be
+da . ER
+
+wn nnn nn nee nn dn nen ene
+
+ote
+.
+
+ener eapeey wepereremenerer Der Per Per De De
+
+e .
+doe
+.
+
+’
+1. . e+ + os + « '
+J99229933999999999-4-399944~44-3-- 4 --- Btn BEI nnn nnn Brendon
+
+
+
+--- Page 61 ---
+NOPBACTY (9E-SAPD TOPCTIISO weysdg o[Suy “Ve-g CAN3Ly
+
+b’s06s 0° 6962 2-822 8 (4am)
+O42 2°29 O°Ek 3 (934)
+2° 222 9° SOE s°92 vw (934)
+
+$01 vos Sov 2OOLE BAIS’ ZVEL “SEZ Ava’ aces CaO“OLISE age’ 206
+
+BWIL SA (STIR) S$39N3¥3SdTO NOTSVARTI
+
+_. £OS°SSy L29Eree OSL 24E CECE «= AES*GVZ «=—-GOS"S¥Z = CBO LOZ 299°SHL = OS2*SZE «= ELBA derby oao-
+SPOT 9999g-eaaaTeDSRW“AIEDeCTT ERROR IDF OP ee aa T ERE REE ET de enn ee ee enn nee meme nne meme mmm en mamma eT CRO
+' . . + ‘ + ’ ‘
+
+toe + 4 ‘ ae ’
+4a 1 . + aot ’
+e 4a 4 te ats . .
+we ne eee pe ee eee Pp we me
++ ++ at tas atone .
+1 ¢ a+ ‘ ’
+tte + '‘ + ’ a
+4 + ry + e +4 + A
+ene Di i Shee rd
+a ‘ +t + . .
++ » + + +5 , .
+. 2 tett a tt 4 2 , ‘
+oot ¢ + oa +ote + . .
+Neen eee ne tet tata tat tetateteD Del leteh tebelat te tetaheten Dad eer ey oe
+' + 2 t 4% tea * ’ . ds did '
+. ) att ’ de d did .
+ste ‘ « de d dvd s
+¢ te ¢ 0 ddd da . ‘ *
+Seinen nn denne nemernennnenen cen: ond nen arernney Baer Derereret DDE
+dd da dodid ’ ‘
+d ad ad » ’
+du d ad ds ‘
+.
+
+wena denne nnee
+
+‘
+
+1
+
+,
+
+‘ od qd ' ddd)
+
+eee eee ene nn ee wenn wenn ene enmmensdenddawaddd-ererennnn
+
+ded d ' ddr '
+
+. 1 do odd .
+
+. qd . dds .
+
+od dia d dd d '
+
+ede wane enn de nde--ddd==~-
+
+a, 4 1 ddd is
+
+‘ do doddi.
+
+d aad . dd ia
+
+id da d d d 1
+
+meee deed arn ren ween dan nadannnnedendqcndron
+
++e . +t d ocd id a a oid dod d
+ta ‘ + ds .
+‘ + d , dds
+did
+
+dennen-----
+
+ene wn ween cent enema neme gene
+
+a
+te ' D
+Peery Eterna
+
+d
+da
+
+d-------
+d d
+
+ad.
+d d
+
+’
+
+waweegaeoan:
+
+’ + 4 ’ .
+Baeg-4~-99-639049439-9499 24-4449 4—-----
+
+22
+
+B
+
+
+--- Page 62 ---
+OL
+
+$07 sav
+
+SL8°89r | «OSZ"8ZP «= SZSTEBE =— 000" tee SzLe°eee
+
+3
+
+aa :
+33
+
+3
+
++ + ++ ++ ot + * . 3.032.
+FEE ESEEEE FtteEtEEETE t+ HEEEEEEEEEEEEEES + 4444449397 33.
+44444444444449) 9 39
+
+EEFERESOFESEEEEEEEESESS Ft FEEETEEETEEEE
+Feeetet +444 + +, ote HH te + tetttt , tt 33333.
+$oeene-~2-39395--
+
+Speen err er ae eee eae
+
++ . + . +. .
++ ttt th 44, ttt + 4, + 44, +43 3.
+4 +t 44, Fe Fe Feeeeee FtEEE EFF 4444446404 444939 =F.
++ + 44 + + ot + + 33 3.
+
++ tt
+
+tt ¢
+
+eee ee ne een nen nee ere newer rns naaenr an '
+
+OSL" Sse
+
+*“(ST-OdL) SA WIMUYZY FHS} TULIOFTT “OT-T emstr
+
+¥
+a
+¥
+
+(141
+(930)
+(93@)
+
+COOEZ RLIS’SBGL “OS AWO‘SESGICEO’ISES! ABY’ELSE
+
+(J3S)GHIL SA (STH) SJINZUIISIO HLNNIZY
+gzverze oos‘ozt! siaézl = OSe°Ss S@3° cr 000°
+
+: ‘3
+
+eel: eaettatatated
+
+Bdd . .
+333d dd . «dd
+B3dddd d . . . .
+
+Bd ddddd d d dddddddd d dd . . dd.
+w----59-dddddddddddddddddddddddddddd-d-dd-d-dddd-d-~-~dddddd
+Dod.dd dddd. dd ddddddddddd dddddddddddddddddddddd.
+
+d ad dd ddddddddddddddddddddddd
+
+d. dda d d.
+
+. dd . dd . d. dd.
+-----3---3d-339-39--33-33d3d--3-34--d3---d---d-3---3----4----
+33 3.33 33 33 33 33 333333333333 3°33
+
+E] 33 332.3 33
+
+aoe
+
+
+--- Page 63 ---
+“SI-Ddd) Ma WNByZy JuSHUIAeTY “VOT-A omsta
+
+S299 44 9°0659 Bo LSA?
+o°sl 8°69 ost 3 (9300
+o°é2ze bere y°y9s W £930)
+
+sol Wd sow eoot2 FLIS‘esst “29 AvO'SESGIFEO’SOIS) AZU'G%E “ON dO
+
+BHIL SA) ESTINE = -STWAGIS3Y HLOHIZ¥
+Gla'eor §«oSe' er «= G29 CBE OOO'tPE GLe'eS2 OS2'SSZ Geez o0S'OL! §869SéB°424 -O52°S8 S29 zy 000°
+
+‘ ‘ . . . O96"=
+' ' . . . 026°-
+. ' . . . 088'-
+. . . . . . . OF8'~
+
+pre ree ce natn een ee eae mim men mmr mam mm ete Te 003"-
+
+.
+.
+
+=
+
+N
+
+fe)
+'
+
+. .
+. . .
+. .
+
+usee
+
+: 3 ‘ : a ‘ : : dd. : : de OE’
+
+ee er een a RO 002° -
+
+d. .
+. dd di.
+
+pron been nen onan sree meme neem
+
+. . . . . . .
++ Pe Sc ne 7) 2 2 ad + . . ‘ dd * .
+
+SORETEOE ,OtHETE AEDEEEEEDESEEESEEEODEFEEEEEE OF +t . dddddddddd  d «ddd d ddd. dddddddddd
+
+epeverrerrerr rc as ois PFEEEEEE EE SEEEOEEEEEFEE EEE 33 3 ddddddddddddddddd dddddddd dddd ddddddddddddddddd d d
+
+eee raades eee gees eeoneeeceend=edddd--ddddddddddddddddddddddddddddddddddddddddddd
+
+. . + .te43 . «od «dd dd. dd ddddd dd od dd ddd d ObO°
+
+‘ settee, t+ 4. « +433 . dddd . . d. d. + 080°
+ab Oe Feeed DE te OF + ++ tt .~* 3 . ad d . ad ad d.d da
+
+ott eee, + ¢ 4.44 FF. 3393 3d dd dddd .ddd dddd wd ddd dd dd d 091°
+
+on pena ted Bagageoe eee e none Bde B-9-- d-d-3dd-~dd 3---d-ddddd-d----d--- dae doo 002"
+
++ 333. | .333 . a.
+
+2333 .
+
+33.3. .
+
+. 3.3333 .
+
+Dar: 1c eet
+
+333.
+
+MOOOCUPU TITS SL). Lia eeeeiieetenee
++ + + +
+.
+
+eetee F FFEbEE ++ + ++
+
+$-¢--4-
+
+: : ‘ : : : EM :
+
+. ‘ ‘ ‘ + OFB
+. . « 086"
+. . . . . O26
+. . . 1 096°
+
+wane n ere eden cenennnteneneet nc eerceserne= 000"!
+
+M eee cen sen esa Renee meee R RO ROT Serr nny 000° t~
+
+B-24
+
+
+--- Page 64 ---
+*“(ST-OdaL) SIG WNUIIZY Jue TMISU] “FOT-A ONT]
+
+€* zoe 8° 18SE 276869 U IL4N
+L'ét Zee aver 2 1930)
+e°2se 1°09 a@zes vy t930)
+
+$07 vid sov COOEZ BLIS’SSEI ‘SZ AVO'SESGIFEO'ZEPIL ATU debe
+
+: (23S)SWIL SA (STI) S39N3U33SI0 HINNIZY
+eoz"zey cie'Zbe S29, ESe EEE HIE 2b0" ste OSsc°SezZ 9 BSy'9t LZ9IZSE | =6—SZ8*Atk | E8S*BZ 762 °6E 000°
+
+oe nt nnn ee rn nn Jer ens nsec merrse
+
+wenn nnn gan nn nee ener ner nnn ements
+
+.
+.
+3 .
+33
+. eo + a FH EEEETES FETE FEF . 1 8 . s. x . .
++ tet 444% + . + tH, SEEEt FEFEEEE + FETTEE . x. ak. . et 3 ts
+AE EEEEEEEEEEEEEEE He EHEEFEEEEEFE EES EEF ED TEESE SEPHEEO ETE 44h * SRRIt72 : & FFF FR FE, EKEEETES,
+HEHEHE  FEEEEDEREFEEEESEDEEEOEET + e+, + Ste FFOeeeS ETE FE axe SEAETATTATATSSE FETE TKATKSERKSSAATAETS FESEE
+fee n angen gn mm men tat bt bboentattentetecnoswnrerntacmmosoren tats RESERELES “SELES ETETEM ~BESEEESAEEE-FETTAETAATELTS ERSTE ET-4—
+errr . . + . at + +He 4 oe F BSSSEE, B4ERzEE , o.88 Sn $e RR,
+at 4+ 4 +h + ee ee 2 2 2 e 6 . x . Par rs .
+rt ae 2 ++ t 6 Fob th eH, + tte H.ttt + tt, zo. . 8 EB, z St & ex 2 E £48,
+oe Feb OEE FbEEEe FEF +. +. ote . g St.% «FE SEF a «Wt Se. eee RE
+nena EDS Nena Sat tebe” tet Sat” Sete” baits San bt data a ee cea Salata 2 dala
+. 3 33 333333332 33. 3 J .3 33 .3 32 3
+2 . . » 33 3. . .
+.
+
+. . . a. . .
+
+wee cen nee w nn Janene teen ene ete eee ne eens ee Emcee weer nn nnnnecenaee
+
+water nme be nnnnn ten t3-
+a . . 3 .
+
+3
+
+
+
+--- Page 65 ---
+8905S H 114%)
+gzz 3 1930)
+cece wv isan
+
+Sov ZOOCZ JilS"986) “BG AWO'SEGGIFEO'ZS"S = ABY‘ObLE
+
+ze2°9LC CBO ZPE = GLB LOE §=—A9ELE_ BG BET OSz°S0e = 2@pO sZt
+
+woe necenan ween 9 9999999 999993-- ~~ -- 9999ITIF------ 99999993999F9-—~--- 993393334
+
+++ . . . .
+‘ obtt FFF + + ‘ . . s.
+
+.
+ete 44 OP HPEdEE tet 4%, . . ~t
+PROP R EERE REE ERE er renee bP EEE ER EE eee n ne eta bab de wen enn or en RESEEEE
+
+oh Heh Oh, FoEE  trtee +44, ooo ttt ee ttt
+SP POSEDEED FEdETE . HEESESESED, PObbeted esses &
+ate toObe So + . at toe 44, +
+
++ , + . 3 af.
+
+193S)3H11 SA (SUH) S3IN3N34410 NOTLWAR13
+€ca'set =9S279°20k 2b a9 802" ve 000°
+
+93993399999399--------------~--
+
+eee nen ee eee wee ree neena j=
+. . *% 9, 338
+st % . RERRKEETES BE TK,
+. 8 8 88 . RRR RAE KEKEEETEE
+« EREREERES . BE3 B8RE RSE,
+HEEB HBS ERE Meme nn FREES RMR HERE
+18% 48S KE, Pac? ef t
+eee
+*
+as
+
+B-26
+
+
+--- Page 66 ---
+MIVH) r011g Woyshg [ESIC “VIT-A OMSLA
+
+¢ 91S9 S"ORse gceb9 uy t1aH)
+Gl 93d)
+bi 43> 1930)
+
+LOOLE ALIS‘986! ‘PS AVO'SESGIFAO’1OKS = ASu’ObSE “ON dO
+
+BIL SA {SIH} SWNGISIY HLANIZY
+
+€80'19y 291 bth = =OG2"ZLE eee see Liv €62 00S 1S _£8S" 60z «499° 491 Ose" ‘set eee eB Lib te 000°
+000' t-
+036"
+
+soT
+
+. 2
+333 .3333,- 3 =«.33
+-9--3333--33- 333-3- 33-73
+3 . te 3. 38 3 53 43 3 3 3
+Petes oe FeeE +4 + tte . “ge 44, BaRgee ae ge eR OF
+$e + ee FL the Pee a ee Se 2 ee ad . Ps e, * . Ok
+* ‘
+
+4+ + . ++ . + +4 $+ ~2 a2. Cs ‘ .
+rane Senn Tr
+
+were rman seeee wee nn en hee Ur dr
+
+coe e gn nnn e ee eee
+‘ + *+¢ 9 3939. 9. : . ‘ . .
+
+. . +.3 . 3 as 8%.) . . .
+
+. + . . 3 333. gg ex xx 8 tet t *.% ee, .
+3 PRD .Bessses 49s FSSHTTT F94TT 1,7 #38 3%
+
+’ + ++ * . .
+Oe LL Sk a a aaa pe ennnQgZdg-8 8 EERE ELA S-TSESTRNTT ALLAN TEESE TELE TA TSE
+b+ Fe4bd F444 aoeeeee, Steet treet e te + . 39 39.ds esate ¢ s4378ee SRSKERAKAAE RAETEET FETE FREE
+SPEGEOS CH EEEEEEEEE, HEEEE TH TETEED THLE TH TH wg tt tf (232 8% o&, 8 8k k RERKRERELEET
+SER FEEREOEEEEEEED + OFEE TEEEEEE FHEEE FEETEEE 3 ask, a3 t
+te et Fh, tt tH HOt Soeeet ,ooteetes ay
+ee ee alee to-t--4eeen—ttt gerd
+++¢4,9 333 33.
++ 3.33.3 .
+3 °333333_3.
+33_333.
+393933-----07 00000
+
+
+
+--- Page 67 ---
+“(SL-BdL) Jorg week [BIC ATI“ omn3t
+
+vy’ 82 Bu 1s
+yet og ¥d w2i0603) «19303
+Laz 1962 go70z «6¥ «6§530)
+$07 Wd Sov E00cZ BLIS"LebL “LEE RVO'SOSSICGO'PEZTHL ARU'GSZE “ON Oo
+
+(DASUBALL SA CL4IS3INIISSIO FONVY
+2bL-69y c8O'LzZr SLC YBE LIVE | -BGHR6Z «= OGZGZ A "G"ENZ eca7ort «SZ ezt Lhe GS s0L ey 000°
+
+wae2- eee eee ee eee nee erie ee ccm en ne nec en ene neananennnnmnnannccaraccacrn, BOO OE
+
+. . . . : : . . . . . . . 000'BP-
+
+: : : : . . ¢ : d : . ' ‘ ; 000° 92~
+. . . . . . . ddd. a d. . . . « 000° bz-
+. . . . . + + + dd . d ddddd dd dd . . ’ « 000° 22-
+fo eeeetee eee enee a cenenneglesetandabbdndntetetenencenn dds ddddd--ddaa dda odode 000° 0z-
+. . ¢ . at th + FL eeEe HEE Atte FFT, dd ddd dddddd .d ddddd dd odd ds d . d  . 000°9I-
+. oe, . # +. t Ft FF FF OH, SHEE EEETE d wd d dd ddd dddd dd. dd dd d . d » 000°9I-
+. + +t + + att & tet tet te. tt +, dd d. dd did dd.d d ddd d . O00’ FI-
+n ee tt % e $oteeee + tt Hae tt ee oy + 1 . . dd dd ddddd d ddd « OOO" 21-
+apereeerrerererrrrernrl. Doll.) ios seek eee wan ece ee den eee n een Deeen en ee es needd-d---dd-d-dddd-dddd----d-d--de-d-d= 000"01-
+Lae F FERe FEE EEEEE aH FEEEe ++ . +. + . . d od dd dddddddddd d 000°8-
+vere yaar Se ar et re a hd +t, . . . . . dd. ddd » dd ddd 000°9-
+a tote Lt ee a + oe r,t tt. . , . . . d dd 23 dd ag 000'F-
+1 te oe . +s . . . dd. d . . + da ddd dddd dd ddd 000°2-
+naga teen ee ne te Re ect cee en peme ween denn dee dee dt nee errata de nn da dan 000°
+. + at e. . tee att Ea d ddd ddd dd 5 d. . « 000°
+. . . . “t+ 2 + tee + 88 ddd dd odd wd ddd dd . do. . ooo'y
++ ,. +t, o +. + Fe € Fett Sttttst tt, d dd ddddd dd.ddddd dd. od . . . 000°9
+. . +e B+, $54 + Ghetaae Sedeetaetet, d dddd dd d dddd ddddd ddd d. d. d , 000'8
+Locaenan ne lenghee eed beeen cde ded EERO RESETS E ERR EER EEE ne Ee -d-dd-ddddd=----d-d-----d-"--"d-="-~ 000'0O!
+ah of oF Eee 44 oe OF tH HEE Ot +. +t, . d dddddddd ddd d. d ddddd d « 900'Z4
+aoe ot tet, ttt tHe Ft HLF . + * + . d d d.dd dd ddddd dd . ddd dd 000'r!
++ Pear reee ry Oe i 2 oo . . * . ‘ doo. dd dd dd ded dd dddd dd. 000°9
+eee eee eee te ee ot tt t+ 4 . .t . d. d ddd dd did gd ddd. 00076
+
+dtc g tere ebb ee ten net nee ee ee BEE
+
+ween eee nnrere ere ennnedrdd--d=-~~dddd-dd 0000
+
+ot ee tHE eH toe . . it . . d. dd .d dd dd 00022
+2 + +t .¢ +. . . ‘ . . . . « dd d . Q00'b2
+. . . . . ~d dd 000'9
+
+coo" 0S
+
+B-28
+
+
+--- Page 68 ---
+‘(91-Sdd 448d 9990y) Suyany, Aq posney 1017y esuey “I-A Oni
+
+1 €€vOl L* p692 6 vecoly $ (144)
+
+orl 8'8L el 3) 9am)
+0 OvE B°S9 pest wv 1990)
+507 wd Sov IOOECE ALIS’SBb1 “SGI AvO'SESS Fao’ Zoth ATY'O = “ON dO
+
+. {DISISWIL SA (14)S39NIN3IS10 3ONVY
+eee cee L99'41L  00G°0P9 = ELE 69S 49186 O00 Lee 8° GSE 499° paz OOSEIe2 §=ELE AHL LU Le 000°
+
+denen nnn n ete enn e nner nnn we dec econ eer eenne wennn tence wersnnen weer renee rene nner nse etn antec encnenns- enceces- 3---33--33 000° 0p-
+\ ; . . . . . . : : . .4 33 000" 8C-
+: : : ‘ ; : : ‘ ' : . a 3.3333 000° S¢-
+: : : ‘ : : : : : : : 3 393,333393393. 000‘ bc-
+: : : : : : : : : : ' 39933933 | _33._3 000‘2E-
+
+weeneees ee aha ne nen ene beeen eee ae enna eben ene eee ten ne nenet ern ccnonmanennnnnsaoanggdae 34" 9" 939999493 000" 0€-
+
+. . . 33333 3333 333 3 000'e¢-
+
+2 : : : ‘ : : : : : ’ ogegey che xe3xx £3 000°92-
++ . . . . . . . . . ‘ * aegagexazzax , OOO'Z-
+at . . . . . . . . . . te 8 SEK EKER EOF 000" ¢¢-
+erorcees CT a aneeheneiieneaenel 8 eee eee eee le ee ne en EEE RO REER EES ORES 000‘ 02-
+
+‘ . . . . . . . & eK ke . OO0'BI-
+
+’ . . . . ‘ . . x x,%4R% 0 xek% 000'9I-
+
+. . . , ‘ . . » 1 # **  , OOO'PI-
+
+to. ‘ ‘ . ‘ . . . t, * . 000°ZI-
+
+Bocce nen n nee elem n ener ew beeen cere ene enna ate nnm naan man ganccnatscssccaens 000701
+
+ee ood
+
+t+ 6 + + ot, ttt . . . . ‘
++ . eo. + + teettt & otek OF s . . '
+cb et ttt tt ttt + At tt FF eetEt tHe ttt te ett teD XK . . .
+HP EHES EO tH ttt Ree EE ER EE FEE EEE EEE TEETH TEETH EE EHTT TER EES . . a 3
+Reanepeenperpenerramtrrrectecterl oll cro iit l Tre oaeaneeennnsesseeesananeerenal ee weer eee e nnn ee wee ween
+ate sede EEERAAHEAAEHAEEEAEE TAT AETEEEEEEFESTS EET EEE TELE EEE ERERE, & aakex , . _*
+1. e Etta eee EEEEEEEDE EEE EE EFED EEE SEE F44F teat te tt + SHEE aeeneeseese F . 1 .*
+. PEOHEEEEEE EEE EH TETHER EEETE ae oe + +b, + .t EE REELETES FFE FF . * .
+. + ebeeeee FO Feette tee Ptt OF . Py . KOK HEEAKERATETIAETE £, * at
+nr eee e eet he bale ee Saat neta macnn rer rrr ne BM KHER EEE ERERER ER EER OnE ERO EM
+. tt. +t, . . . . . HE RATHER TATTRTR FRKKTK LE
+++ ‘ . + « . . . ERSTE RPTKTERETALT ARETE F
+
+' . ER REAKAFESTRARARELE RESTATE
+a ESSERE REFEREES .
+KORA RETIRELE mmm nn
+3% 3% F442 2% .
+. . x Xk a ak ‘
+3,38 . .
+
+| . .
+
+000° Pe
+000° 9€
+000° 8f
+000° 04
+000°2b
+000° br
+000° 9¢
+000° Or
+000°0S
+
+
+
+--- Page 69 ---
+‘(98-SdW Gav WA) 2011g JuomMUs Tes YyamZy ‘gI-g candi
+
+vous = orseeZ AGES BH Cua)
+° b2z 8 (930)
+S°6st ¥ (Baa)
+soy % Bils’ cose ‘SZ Ave’seszzrao's90L Aaa'Sées "OM 20
+
+(238)0°9Oly9 53KT1 07371 (338) StL SA CSTIND S33N3¥9510 KIMMIZY O92 S552
+OO'SZE LISTEYE SEAOLE OS2*EZ2 L9PPT EPS LIZ OOSGRE «LINTSSE «EET EZL | OST ES 29123 feos 000°
+
+9-74 3--339335935399333-:
+‘al a
+a
+a
+deel
+
+ta dd bee ieiir
+Hd dd ddd dd d d dddddddd dddd
+dddg d
+
+Peerevewe
+
+alt ae - at _ . __ Pry
+
+2 eveles + *
+3 3e sfee s
+B2eees
+——— 998333333-ee 2s
+e7eot . . *202S8 * “9Ofor- * - *SEZIL- “BO RLE- S
+. . . “yz . . “09 “ “09 “ge . a
+a
+
+. “hal . “202 * . “eo * “RSE “OSt :
+“22S9257 “2062685 “SEOSeSE “2/Z0SiE “ZeszZeR2 ~ “SOOEORE “ARATE “REZSLSE “OOLZGOE “SEZBiSy “1esidos
+
+£6 1005 6 Of Saw ety 1a
+pa¥X3 x3 w38¥dHOJy JINN WYEOOWS Not
+
+B-30
+
+
+--- Page 70 ---
+Ooo" Sze
+
+Z16°bYE «EEROIE §«OSz°6L2 LIN" S72 =WS'LIZ OOS*OSL «LEY'SGL «KEE"92L «Osz's6 «= zgt'29)— eeONE
+
+*(98-Sd GV IH) 401aq yoowusyesyy ynUyZy -yET-gq omnsTy
+
+TLIS ‘S664 “LSz AVG ‘9692Z080 ‘1901 ARH '6666 "OM a0
+(338)0°90299 *3HI1 0N3Z1 (238) SHI1L SA (STIM) ST¥NGIS3¥ KINKIZY
+
+oo Bee ay
+
+vou ss pose
+CS Oe
+
+ees corres
+
+“oeedt
+“9
+
+"284
+*2eseesy
+
+O92: S52
+000°
+
+ERSSER SSI 9588
+
+Cee ere ere ee Ove
+
+penenreane
+
+*6@E0L
+“9
+£6)
+
+“206266 “SED6ZSE “2z20S1E “Picea “ovovon2 = * “OB6271E  “BELOLSE
+
+£6 3998S 6 9f-SoH 84 111K
+ZIdAVxI_GOONd_3A1SSI9XI
+
+"SEZML- —"$ORLE-
+“0
+
+“ee
+
+“9Se “6Sf .
+“OOZZN6E “E6ZBLS? “LESI6OS
+
+w5$39998u 310008 HYWOOUd Wds
+
+B-31
+
+
+--- Page 71 ---
+‘(9E-8dW AAV WH) 20119 dooig ofr] Appensnag "pi-g eamsig
+
+Vios a me
+yc22 a (830)
+fest ¥ (870)
+oY *" aLis’ce6s ‘1S2 ava’esozerMa'190k AaN'6SGS "ON 20
+
+(33320°90259 =3WEL O8RZL (235) SAIL SA (STEM) S3QHGYII4IG MOTLVARTS Orezigcray
+OOR"E2E LS AeE | «EKROLE = OSL" ELZ " SBS"2i2 OOS" HHL AIESS) OEEE*HZE «OSES = AGL*Z9 OTIS =O
+
+e eeavesrersgoeduatevds 000°
+cen oe . | 06°
+. ae . .
+eee * * ve.
+é * nas avee ne
+oe eee =) 7
+© venders ae & :
+wee . . .
+sa ]se es qs
+. es wonle
+
+sere Ts eae
+we as
+. ee ou +
+eee pen ee
+eet ee ee a Pc
+. Tee eee al. * i *
+«
+
+suelo gsvestex ¥ .
+ae ues
+ane
+
+* I
+
+@
+
+ss2ob-
+2
+“O5t . “202 754 . “ese . ity * .
+“BELSISE “OOLA96E “SEZWESy “LOSL6OS W
+
+£6 308s 6 9F-SeM 84¥ 111K
+Tgh¥xX3 dODID SASS IINI nSa¥GNOIn 3 WOON MAWSON Ba,
+
+“65Skh . “2028 “sth ‘ “30ROb- .
+
+*0s . “eZ “$e . “09 “é¥ .
+“20h "Sal 6st
+"@zSe2s7 “20ds60£ “Sidaess * “2222682 “ORO9082 * “6R6275E
+
+
+
+--- Page 72 ---
+*(98-SdW GV IH) Jog dooig efzeq Aqensnuy -yp1-q em31q
+
+9:0ttS aL" 92e S605 # (137)
+O22 42 (330)
+v'6SE ¥ (93a)
+
+SOY * BLS ‘S664 "462 AVO ‘ga9zzrE0 “1901 AdN ‘6566 “OM a0
+
+(925)0°90299 t3MIL 04321 (23S)3HL1 SA CSTIW) ST¥NOIS3N NOTLVART3
+OoOrszE LUGE FEVTOLE ASL°G22 s9oreee CUSLIZ OOS*OML ZbY"SSL SEE7HZL OSZ"E6 OL 29
+
+“Z990LLS
+
+“2a
+"22gezsy
+
+auee |e 2s veel
+wsjes ‘ses 5 ae
+sens
+
+72025 : ‘ - . «foeel - ~§52ah-
+
+92 .
+. * . "202 . ° . “9 “Bee .
+“fezeisy i
+
+£6 1485 6 9f-Sdw ai¥ 11TH
+AloH¥xa dOONO 3A1SSIIX3 4S558938e IWOO WVEOONd Wis
+
+33
+
+
+--- Page 73 ---
+‘(91-Bdd Bonyqosny 34) AyjreouyUON] Jepooug wy we[qorg esuey “gT-q emnspy
+
+OOO" SEE EES
+
+‘9 eel 3 (530)
+° 2 ol oy (930)
+ad
+
+$01 Yad sor fezz AR
+
+(2as)empi 24 (23) S]empi S22 Zone
+
+ghivt 22755 1 3r4% OStLE bOrLE £b50€ 92°62 Fa°8Z 29712
+OOO"ZBS OUS*SES —8OO'SEY §«DOS'HEY §«OODTRRE «DOSE §=O0ON62 §=—005"292 DOO 5
+
+9661 "200 Ava
+6922 19380
+
+22033 O7Zi00 «St 311s
+
+QOO"EOLE == OOO*EES 92512
+
+69°92 OnF9e zetse ££ 92
+OOS'S#) 000725 005° = =—ano*
+
+33 000°05-
+a 00"s¥-
+
+g
+
+3
+
++44 —
+teehee +
+oot th +
++ toe te
+see]
+
+oer
+
+| iad
+He
++ +
+
++ + +
++ 7 [te
+e+ ttt + +
++ tle + +
+> bs Sena
++t Sad +
+
+oe
+
++
+3-
+3
+a
+3
+—
+
+‘ “ezbt2 *yesog “S6zéb
+“OL “SL “42 “92
+
+"9Sf "Sst “955 433
+“ySA9G9L “ESDSERF “2yZTE9S “Byles?
+
+“Oz0z4 "£0521 “}g06
+“OSE
+
+omit ili
+vase | .
+BE BES:
+ss
+rr
++ | + a4
+4+
+
+*8E *s$ “gs 2s
+"9¥e “gEe "28S "OSE
+"49ZS0E "slovel2 “9209222 *
+
+PHI OF
+
+“g690e.e
+
+“99e8 *26624-
+"69 .
+
+a oan ay by
+peenees
+eeeee v¥ene
+veal vesseees ye
+wusessens
+
+WNIOOw NOM Ow ty Po POSS AASSASAAAAARRS STS
+
+BS98888223922292892222289S232228222328222298288
+
+| on] :
+» .
+
+“oe °
+
+ween °
+
+rrr — :
+
+a =
+
+9333333 000"
+
+"9OELL- "29" TEL9N2- *beEhe-
+
+agQg@esrna wTNO@GO
+AO BIS RRA ARAN
+
+“Seb 313 . .
+"E6ZOYGE “MLGVELY “S¥EEZLS “LIZELL
+
+qa
+dz “ok “$b a
+v
+a
+
+B-34
+
+
+--- Page 74 ---
+‘(9I-Sda Bonyoeny 7,4) AyzeouTUON szspoouy » woqorg osuey “yoT-y oandry
+
+Ad 33028 O9ZL00 SL LIS 7661 '210 AVG
+sse2 Aa 86922 193F80
+
+{2as)omj2 8A (33) B1NPISa1 ~ZONVE O00" 92692 == OOD'Y 222712
+8220€ bat 4 29792 25°22 £0722 £43364 925Se Sete S¥F£z ystz 022
+29,90 =OSZ*ESY EEE*EOY L1G°2SE OOS*COE LeOeSZ L9P°1OZ OSZ*IS! EEBODL Lty°OS " 00°05
+
+000° R?-
+000°9¥-
+000° r¥-
+
+88
+
+Pisdzssgnasagds ang
+
+nu
+
+0090":
+090"
+900°
+000"
+000°
+00°!
+000°
+000°"
+000"
+Q00°
+000"
+000"
+000"
+000°
+000°
+000"
+900°
+000°
+000"
+ooo"
+000°
+000°
+000°
+oco*
+000"
+000°
+000"
+000°
+000°"
+Gog"
+g00°
+000
+
+000
+
+000
+
+000
+
+coo
+
+000
+
+000
+
+000
+
+000
+
+000
+
+000°
+000°
+900°:
+000
+
+00
+
+"R9S99S A RAAANARNS esses oe
+
+rs
+aes
+
+gia git ad we eer eget fase teen
+oi “tae fe “fer ° yor “tie te “tee 5 iz "6 “Séb
+“9LSO6LL “Sleows “SSSLOSS “SLOZSRy “Lévesdy “bevéere “LESLEZE Bch I a “9LOELSY Epes ts “Oséeey? “SLASZSZ
+
+a
+3
+¥
+a
+
+
+
+--- Page 75 ---
+‘(9T-Bdad eonyorny 7g) 4jpreoulTMON Japooug yp Wofqorg eSuey -yT-g@ candy
+
+F S2zt 6-soy9 ya)
+
+O'SE 9705 ost 062 (930)
+Ogre 27692 ivgét ¥ (530) .
+sot vad soy OFZl6S FAIS*$56h "21 AvG'gsgezceo’esez AgW'D = “OH a0
+
+(335)0°92692 3H OFSZ1 (235) Sa11 SA (STEW) $39N3aRId1G BOTLVARI2 oregteztiz
+OOO"ssy Lbs zSy sEM'Shy Ose-9zE «299° ZEE S00" t62 OOS6'2 216202 FEET IIL «OSL OZL «LSE ES tushy 000"
+
+se Je
+vavesse vay
+
+soe eer
+Fee 44st
+
+“LOSSE *2L821 “Sod "seal "S2ds- "OSLL- | REGHL- © “SGEZE- «= “ROSRE- = "LOSSE- 6
+“sh "02 "St “ze “GE “L? “1s or “bY “Ef °92 "02 “st 3
+“Ere “OEE “SEE “92k wits “682 *¥lz “We “222 “She “£02 *20z "BSb Y
+
+ALESY3R1'1WOR B5002N3 AOTLYAST3
+
+‘WW3d 1103S ww id Ysmvrzt =33¥dHOIn JWMOOM KyedOWd Mda
+
+B-36
+
+
+--- Page 76 ---
+BOWLS. OSATTA),
+427.987 670,708 $13,500
+T2UhO TIME! "O97 OUSECT
+
+:
+3
+
+a,
+«a:
+30003,
+
+2n,
+RANGE RESIDUALS (FEET)
+
+57.
+WE (SLOOHIS)
+
+279,
+299,088 26,0542 82,093
+205.
+
+T
+
+23754
+
++
+
++
+bed
+bh
+s
+w
+>
+w
+i
+@
+is]
+z
+w
+4
+7
+0
+2
+°
+w
+z
+°
+3
+4
+aw
+
+RADAR 033001
+v
+
+fADAR 03300}
+
+ORACLE Ri
+
+APM REY 23751
+
+TASS TERALARRARAE PRSTARRARART IIIT
+
+wea iawn heh hs
+
+oftware.
+
+B-37
+
+Figure B-17, Example of Errors Produced by Oracle S
+
+
+--- Page 77 ---
+ERRONEOUS TRENDS, REV. 23761
+
+STS. MGLOIM. FORTEC, 397OLSS §-207D759. GIFTED, DeTeTES. 2700199, sOZ TENN. 402t7e7, SENET, 09977
+
+173, az. 4 3. me mm. a a me “NE OE a:
+20. 2?, t2. a .
+
+-1%44., 20727, asaot
+
+— o anna ae eee = vse sweneennave errr e—rerew enna mere
+000 42.70? 5.48) 128, 191.167 . % A . 22d G77 ae. ee
+
+Baek MATE OLFFCREMGES Lode es sieeigecs Te MATIR BHNEAR 287.202 “ Tikes Yang: (347.0:
+OO tan, O310,ACW 29759,QRs15995.DAT 271, $969,530 23001
+
+st
+RPM REY 23751 RADAR 033001 et
+
+' 1 1 '
+
+, t ‘ '
+
+' , ' t
+
+1 1 t t
+
+t 1 1 '
+
+' ‘ 1 '
+
+1 ' f t
+
+i) i) i) :
+
+i) i) i) '
+
+: t 1 1
+
+1 t f 1
+
+' ' t i
+
+. ' 1 '
+
+' 1 ‘ ,
+
+f 1 ‘ 1
+
+i f ! ,
+
+' ' ! ! i
+
+, i f ' 1
+
+. aol to. .
+
+' '
+
+'
+
+Noe '
+
+! !
+
+1 ! 1 | ' '
+
+! i 1 ! ' 1
+
+i 1 f ! ‘ 1
+
+' 1 t t ‘ :
+
+i ' f ’ t t
+
+‘ ORACLE REY 23752 1 1 1
+al7501 RADAR 033003, t 1 1
+“278 | ' , ‘ 1 1
+=1300 1 1 t 1 i
+=2325 ¢ 1 1 1 f !
+“1380! i 1 f fl t
+“378 | f ‘ f i '
+=.400 | i i i ' '
+=.425 1 ' f ' 1 ,
+“4%? 1 ! t ‘ '
+AB ‘ t ‘ ' 1
+=.500 # f i 1 rn)
+
+o. mh 103. 4 208. 267. 308. 357.
+
+TIME (STLOMDS)
+RANGE RATE RESEOUALS <FT/9C)
+BIAS -1.44 STU 12.41
+
+Figure B-17A. Example of Errors Produced by Oracle Software.
+
+B-38
+
+
+
+--- Page 78 ---
+“yousy, oyeyeg Aq pozo0jz0q] Story Aosing ‘gT-q eanayy
+
+zzz 9 678299 (199)
+
+ole ost 363 (930)
+
+e221 2°92b ¥ (930)
+
+Yad Sov OLZ166 ALIS’S6SL "29 Ava’BE;ZZrEO'SL6E AIU‘LS = “OM dO
+
+(238)0°6969S *3W11 08371 (935) SM12 SA (1a) S39N3RdIId Z0KVE 0760769551
+
+O00"SZS OSZ°LSY OOS'ZEY OSL°ESE ° Osz°o0g = oNs*292  OSZ"ELZ = bOO"SzE SZ" NEL §«6Oos"ze = osz"fy = 000"
+
+33333 000°0S-
+
+3 3 000°9)-
+
+3 3 000°97-
+
+za] 000° ¥¥-
+E} 000°2?-
+3-3-3 000°07-
+
+EI 333 3 000‘St-
+
+Te » sux 000°9E-
+.
+
+# 8 « 000°%E-
+aes .
+Petit
+nae *
+efi
+S susasess a
+Pt) en er
+a
+ween ene *
+= teneuene *
++ eee] e444 wees
+Sant oe ane oe
+Se ete ee ete oF
+oe eeesletee settee +
+toe tee tee ttte
++ tebe eattee tette Gt
+HH Ett ttt
+& Ft + eteleseeee +
+a)eee tote | +
++h $44 $94
++ tte +
+Fetbeesae—e
+Fete tt +
+sete] sesetee
++h dete
++
+
+“2d . . ° “9OL9L- ESBZL- “ELS6L- «= Y9SDZ-  “BELLZ-
+“Sf
+
+2 : : : 4 : Be
+"ase
+
+q
+“22 “02 “st 3
+“PSSOLS? "L6¥9SSS “ZBL9CZY 3
+
+. . *£55 “sel “eZt 74) “el “2b “22h “Zeb
+“OSTELGE "L67OELZ “BIZSESZ “OSFVEGZ “LEOSVES “L7ZVMWOy “VPBSERT “LYEDLZS “9760199
+
+AWOTZH 2S31¥N10¥003 AZAWNS ONOW
+ZOCIE AMOMTY) WH 13 765¥HEZ wI8VINOIn JINGOH WVEIOSd Rial
+
+
+
+--- Page 79 ---
+“HOBLY oy Moveg Sq paysejog saoiag Aoamg “yet-y oindyy
+
+o78le9 B C1a9)
+ost 3 (930)
+29ut (yaa)
+wor O1ZL = -BLES‘$461 “ZO Avo‘ SKeZZteO’StéE ATE‘Ly ‘ON WO
+
+(398)0° 6969S F3MEL OWRZL (338) WIL SA (Cd) S30NaNRIIIO Z0KNE , ov ooteytat
+OO'SeS OST *IEY §=GOS'LEY GSL"E6E §GOO'OSE §«OSZ*IOE «ONS 272 (Ose wlz GNOTsd | oosz’tEl «ans*ze Cs2'fy = 000"
+
+900°9S-
+
+000"Gy-
+
+00°99
+
+a a
+F
+
+#4839
+
+itd
+
+§223838332
+
+83
+
+te bee aebetee +
++ + Oe FHEE OF Ob bObbEED CL Lo ee)
+[sa +4 Th FFAFADEEMD EE Fhe ee EE olous wy [ae wee
+Ww + FL Fb Aed DF FEdd + Ot Hd FOtde w Yeteee © eH we
+
+PETES . a ya even beans
+toe te SOE tee He tet wale seve Vevsewwle ose eee ow
+
+t+he +” + Ont [ee at + weNeeeay ow
++ eee] t+ tt tee +t wee
+tte b ote vl
+
+wee ow weeny ” * woe ~
+added Let eT hee ie Cet Loe tee it eee
++2404 3
+a2 39 fa a
+3
+
+Ej
+
+UeRRHS He Ow Bly .
+
+gg 8822282828223
+
+38
+
+$822 2222823228288
+Ssivsssacsadsaase
+
+000'0S
+“90LYL-  “ESBLE- =” . + “GELIZ- 9
+. “ay 9 ° . “SL a
+* . “svt “gdb 74) “Lh ° “alt “Lt ¥
+“SOYEIGE “OERKZ2E “ZUSAEZZ “OORSWSZ “Lo2rlez "SOLSbEE "Sézenor ‘ODRSeeY “SéROLES “OZ6RL99 ¥
+ANSISH ISILYRICHOOD AIAMNS 1939
+SOOTM AWOMI] YAH 14 s6uvig2 wIBVGHOIn FINCK bEDONd Rd
+
+B-40
+
+
+--- Page 80 ---
+{DESI S"9OZTe HBNIL CeTZL
+
+Oos'ezb «6CEL "EEE =6EROTLSE
+rt
+
+SLEIZE
+
+Etesveass
+
+“oerte "etLor matii¢ “st9ar
+"st “et “st “te
+“20t “Eur “Unt "eat
+
+"YEGZEES “TLE9ESS “SEPOTER “SZIGTZE
+
+‘(91-Sdd NAN FAjoOg) We[qorg ou
+
+rez
+tL
+
+Od sot Toot
+
+eens
+smeeeenns
++ oeee
+daaee of
+eteetee see
+te]ee s
+$o9—boe0
+Pe
+
+“6Usst
+
+mid
+
+“16T
+BELESE
+
+i) v92 (Baa)
+oe 4 $7ese ¥ (psa)
+
+{058) SHIZ GA (33) SEouaERaZIC TOW
+6FZ «OSE STZ «6 CES’ BLT een cet Ss2t2ot
+
+LTP Te
+
+THOVp suey
+
+s'9z?
+eo. St ooo"
+
+BLIS'SEGT “ZLT AWA'OGSTTCEO'SZIS ASU'STOL “OM dO
+
+L$ a5 44
+
+vo—ve8de o00"OS-
+ooo‘ ss-
+
+o00*Sst-
+
+. oO FF-
+ee ooa'zr-
+ooo ‘or
+
+ogo" 8E-
+000 °SE-
+f00°RE-
+000°2E-
+
+°
+one
+
+tt 2s
+
+otottnee
+Beeteee
+t—:e
+
+“ESOET "Test “90s “ests- “$0SZI-
+“es “as "te “tt “ss
+
+wet “£0z “tse mils “est
+“ETLESOE “SSPOBST “OSFTESZ “sPSeeSz ~“ESZOOOE
+
+SZOL “OM MOILVSId0°* “CLT AW NYIUOr
+TOOLOO Bvdva’’- “SNdMONYa
+
+a—s*-4
+“oatst-
+“ee
+“SSE “ESE
+"ETOCTSE beLBETY
+
+s@MvdwOD. 3 1NGOH
+
+000 ‘OE-
+co‘ sz-
+ooo‘ sz-
+O00 %zt-
+aoa‘zr-
+o00'oe-
+oo0°aT-
+ooo'Sst-
+oCO'eT-
+000°2T-
+o00°at-
+900°6-
+ooo’ s-
+aoo'e-
+000't-
+ooo"
+900°
+oooh
+oo0's
+000s
+000°0T
+ooo'rL
+ono st
+Goo' ST
+ooo’ st
+000 °0t
+a00°zZ
+oop ee
+o00"Ssz
+oo0"ez
+000° of
+ooo're
+coo KE
+oo0'st
+eo0°se
+coo"oF
+coor
+000°FF
+ooc"ss
+ooo OF
+‘» 000°0S
+“TEL6I- @
+“3t a
+ase v
+OTetOb a
+
+Wow Ke
+
+*6I- Ont
+
+4]
+
+B
+
+
+--- Page 81 ---
+‘(QT-Sdad NSN JUjoOg) We[qorg eupyoey oFuey “yEI-A OMSL
+
+avsees € Care atts & tna)
+rst ian sost 2 (baa)
+Treat 27322 zest ¥ iped}
+ae] my YOOE MLIS'PEET “SOT AWUSESLETSO LOLS ASU'STIL “OM dO
+(ONS) S°SL00L TENTS O8TIL (8S) BTL 8A {Ld} PQwEeEZdIG BCE S GEERIE
+GOs'r9b | «6BSETEZD | 6OLTET SE SL0°99T VELESL «= OSETTET «GOL EET «COLT EST «-SURTSTIT 6 ENOTLE ces" et eso” ooe'ss
+. :
+e00'Os-
+eo0's
+a00'SR-
+booth
+oo0"G
+gao'me-
+Goo" SE~
+eon’ sE-
+oao'ee-
+Con's:
+oa0'se-
+coo'st-
+ateereavorel coo’ ee-
+SHTTDPORVOEDERIED © ooe're-
+PPM EMD DESERT DID ETEF Ooetoz-
+ett O0e'sT-
+sene © g0o'st-
+o00'ST-
+e00'ZI-
+oo0!0T-
+opo's-
+ooo's-
+ooare-
+one'e-
+oop”
+iT ha 4
+oooh
+o0o's
+ooo's
+ooo tot
+8O0'LT
+coo’ eT
+boost
+ooo'er
+ooo’
+oon ee
+ooo be
+ooo" ae
+ooe'er
+O08" OE
+800°ZE
+o00°RE
+o00°SsE
+coe er
+aog*or
+oon Es
+aaa br
+ooo
+coo ar
+cde‘es
+“ST6ST mitt) “Esset test "Ostet “pOLST- “Oveal- “98S6I- Ga
+“St "at “st "Be “et “ef “ez mi “it x
+“£ee “He “ste mii4 “ere "S8e “9ze “SEE "O8E ver v
+"SOLVES “SEORELE “SSEETOS “ZESTRCH “SESetE “TESPSPE “ESGCOTE “SOPESTE BLISESE “ESSSTID “OSSTTLS “SPOKES “POEETTS ¥
+
+B42
+
+SIte "OM mOllveEdO""“"68T AYO WYEING
+TOOESS W¥CWa" "Sage a3WW@HOO. TINGOW HVEDOWd Had
+
+
+
+--- Page 82 ---
+"(9° Od.D BOHVOYPoW Aeyy poyNuepy swejqorg Suywyy, -oz-q ens
+
+Ose Sie 3 =$28°98E
+
+11a
+19305
+19308
+
+ZOE IZ 3L1S° L068
+
+(351311 SA
+OOS" i21
+
+"974 AVO"SESSIFEO' IZZIE AdY'ELIL
+
+(STiWI S39N3833319 WOTLVA13—
+
+see est S29" Sb OS2°€9 s2a71e
+
+adeeeee obey
+
+a OEHEEHEEEE EE HOE SEOE CHEER EEESEDEES FEFESOHEFEEOEEEESED +
+PREDEE FEEED EEE OEFFEOEEFEEDEFPEETOOOOEE FHtDE Ft + +
++, CFFOERO ERO ££ oe ee * * +
+
+POEM nH Bn bn nn nnn ne eee ee ee ee -
+
+«
+
+Sb-e- 0b be etete—
+PEHEESESSSEOESEEOESESOE FF,
+
+seeeassesassesease B assesses
+sts 8. 8
+
+teteret
+
+(SINAN) sourg a[30y
+
+B-43
+
+
+--- Page 83 ---
+‘(F-BaAd BOHeOOTPOY J9xFy poyUep] smo]qoty BupUTY, “VOR-A CanBLA
+
+ila
+930!
+19301
+
+ZOCEIZ ALIS "LGN °9ZE AVE’ SESGITEO'IZZ11 Ade EL a
+
+. . . . fJ3SIGEL SA 02319798307 1IG FoR
+GZYOGE OS2°BIL GLB WZ OOOSSS GZIEZZ OST Ii SLE ESL OUSLZ1 S29°Se OSL" E49 S18 1€ 000°
+
+wee ee fr en nee ne te ne rn ee nee ana n ce remem rene mannan a ane enna
+
+» « » * . . . .
+. . » . . .
+eee at eof, . + 1 .
+
++ * bee * tf + + . + + . .
+Pe See ee ee Reed 2 Sod told Soh ieee et wer er em en en nnn nnn ewe rena
+. +t el ee & FOF FF ott O4F & Fteee * >
+ot Pee EERE OE TE Pe eh Fhe . +
+oeet 44 + HS SHEEHTEEEE FFF FEEED ett 2¢ e+ +
+ae ote, FF FREER HF HOF FFEEE SHEEE HH LEH OF
+errs Be eerie een © eer ones Soe ee 2 ee Se
+
++, + OO © & FESS CFbEe LED BOE HLF
+eee Fe FHF, FE Oe HHL eH EEE HL HEE
+Feebeereees tter + =
+eh Fete eEeE 7
+Petes Se es ee
+oe dette Fe Hee
+e . * bette oe
+att & FObSE FE
+.¢ seeree +
+Feedbete-td-8
++ tetee e+
++. tee the
+theee ot,
+. tee #8 8
+La aaa al lala thlaaltaeaatiacietaaie tenet ateateeeeenth th tt ett tall
+. . « . + + 8 888
+* * . . 888 8
+a . . . .352 ases .,
+. 2 . . iti se.
+irri ots Sh.
+. . . . + . 8 38 S888 &
+. . . . ‘ ateses = 6&
+. . . . . B.8assse 8
+‘ . a . . e .888 8 *
+aa etal atatatatataed Dott betel bol 2 0 Debaleieel Deal
+. tees , : .
+* B ssessss ss 38
+. sae 8, $88 33.
+st sserss os
+aaa eae ete LE Set Dee 0D Dl 2 Dale 2 dad
+. eB.3as | 82ass2 8 a.
+. . . . . . . . 2 & 8.5 8 SF 8t
+. . . . . . .t saess & set. COO'Sb
+. : . . . . . . . 338 8. & sas8e 3 COOP
+000°0S
+
+(Ly) Jong o8ury
+
+NOOUTNSOOUEN Aw
+
+NR eee
+
+wns
+
+Noo
+rw7rro~m
+
+BEEEEEEEEEEEELEEEEEPER EEE
+
+enim rr ns for tlt kit tt tt
+
+
+
+--- Page 84 ---
+‘(9T-Sdd Ad es7Oy) Weqorg osuey oun WIN “1Z-G ondary
+
+Zeoect ¥_ 1834)
+
+$938) 3UE4 Sa fhIS3ININIIGIY Wve
+
+7Eaekee  Eahezce gce-sde ¢ a ~~ ald-ge nds
+none.
+
+arene
+
+Co ey
+
+aGIIsedsa™
+« O5320042~
+e393:
+
+s099s9Te” la
+a0323¢eTe +
+DOCS ale ma
+
+.
+.
+°
+.
+.
+.
+
+wena eeetssetsccecosqeees®: woconevsst 39030932]
+
+rr, a tre? "S080 04
+2 AEID9G=
+
+o aC295see
+
+© 0000992
+
+* HIs0966
+
+weeeewr
+eles
+
+e 0480
+o¢ oF
+
+? .. ‘
+Secasqean te ere avenseanasaseseuneeeses
+
+AISIS+6E
+a32950e2~
+Hocrcese
+@o8saFat~
+
+i
+Oonace Bo tlant
+Geet § ‘e300
+|
+
+
+--- Page 85 ---
+(81-BdL) WId JoyY Wo[gorg sey esuey ‘Ze-qT omnByy
+
+U2rbe 0° £022
+
+G yiOL Yo tL4Nt
+
+set "bE yeti 3 19a)
+é° abe O° SK O6eSt Ww 1930}
+
+$07 Wid sov
+
+000'r8y «O00 Ory §=G00 dee = 00 2SE
+
+. . a
+naan Drea ED TTT eal
+
+* . .
+PEPER EMER EH peer tn nn ennnn
+FFEPEEEEEESE OEE .
+tt tt + FFettetede, . . . .
+THEEEED FEEEEEEES F446 + . . . .
+
+Eth FEEEEEESOEE FEET . . . .
+hn ee bb R OSE EEE ESE EE ER oo nee nn ee nnn nner nese enema ne nen enn nn ens
+t. b+ t4bbbeeee +
+. FOEEEE GEE EEF
+© +e tebe te
+. a + F4RSESEF
+ne eS ee
+ot tote,
+«tt Het,
+1 beeetee,
+Feet $e
+
+meee econ mene ewe n ener ssnsna=
+
+werner nena n tt
+toate . .
+etttet
+t4tee . .
+
+.t + Feteee
+
+eee ew ce nee eee ee eee ee ne enn e pare eee ener nnn aw awane| Farr nm
+
+000° 072
+
+COOEZ BLIS'IOS) ‘Lyi awO"GESSirao'SoEs Aqu‘OLeS
+
+fQISIBHIL SA 199S/131S3IN3N3dd10 FLV JONWY
+000941 = =6900"ZEr «= GO 88 O00’ by 000°
+
+z. SERIE
+
+1% . . Re RES 5 FTE.
+
+ee Dette Sie ec eile tlt bee fos |
+
+: ‘ RRESELES EEK ESKTEF FFT
+. EES TAATHASESSASREAATATARTTTEE ,
+. SERSTEXEESALRTTIE FE, FEE 8
+. RFEE SEX 5% EF
+wacrer nn S BSH SSEM EET ETE WW 35
+«  B Beegeesses 2,
+o& FS5358353% .
+3.3 33 333 * ‘
+segues, . ' ‘
+mann nH REESE RE Bon nn nn en nnn nnn nnn nnn nnn en
+* 33 388
+' 4e33%
+. S8taszee
+1 ERG
+--3-34-3--
+issts3
+.£38%
+32 238
+
+‘ . $32 % . . 2 . .
+
+a tootet , . 33st
+
+$4084, ¢ ' 3323
+
+. stttttt a ¥S338E
+ere to Sto te ee ttt tole
+FOFSHSSessteS ESTES
+H+ FEFFEseetsseT ¢
+. » #34 434998 £
+. 33 2333
+
+arr . |
+
+Pees deet a. ¥ 8333 3,
+
+B-46
+
+
+--- Page 86 ---
+“WT-OdA PSN JON eaBAyOg UOTDEI0q ego] Oplg “Sz-q Oan3Ty
+
+ose «= 19e9 a CLE)
+one Sob 3 (p30)
+Tost be ¥ (530)
+vh-bdd LOOSIE L alls 9661 “SLL Ava
+
+000°2 FEL2S0 (2e8)amy2 BA (8118) S]UMpyeas MITZY OOO" FEzet == O00°9S:£0°S0
+20°E4 r4r43 SELL 63501 £0704 21760 te'e0 77°20 95°90 ZEt90 92:S0 09? 70 ¥S?£0
+-GOO°ESS § 216°90S LEB O9Y OSZHLY LIP'SPE EBS ZZE OOSHLZ LEY"OEZ EEE VSL OSZREL £91°26 £0°9? 000"
+
+000°0%-
+Oor'er-
+009" 9E-
+o02"Ss-
+oo9"¢s-
+
+ooo" zE-
+OOy"OE-
+oog"ez-
+Goz"22-
+O09" S2-
+000° #2-
+O0?"22-
+008° 02-
+002°61-
+009" Zb-
+
+Tate
+ria
+
+DMO RR ACNOAN ONT OOM eM rom ari
+
+SSSRSSSERSESRR SESE RES IERERSRRSSSERSE
+
+ines
+3 Soe Sued
+aeaewa
+
+i
+
+pireerveeeerereds
+
+Sbeereteeesees
+. . ZE98L “$7991 “2RyEL ° 6086S *selz- “OELEL- “OVYOL- “SESBL- “ZS961- *
+. . “62 °6£ “ts . "92 “OL “2s “6E “62 ei
+. ii) 317 "2st ° “ool “9 “¥ °Y “ “€ . Lt
+. F2LES "“SBS9ZES “ALEG/29 “29FOUGE “CZIPGOE “SSEO0E “OSSZSOE “ZS6SSSE “L¥éZLzZy “97BISOS “ZE06ERS
+
+CQ3SN_ LOM 38003208 NOTLIZ1IA 3BOIZGIS) S3TOMY HOS FJIVIS 101d O31¥4399VX3 G3SM “ZIdW¥xA 3802730IS
+
+
+--- Page 87 ---
+“(PL-BdD P28N JON e1vAzoOg UopOD}eg eqo7y epig “"yEz-q esr
+
+Ses = OTHOGE G19 w (43)
+¥'91 ow s'oh) oa (930)
+ats 1) y 081 ve o¥ i530)
+yh-Odj 100h1G 4 SLITS %66L "SIL av
+707 vad sor wory = Ag 96922 193r80
+o's t£n'99 (owbjamys tA (ey) syempysey MOT LYAaTE GOO" ssee1 == OD0'SE0?S0
+
+20°54 bze2h Setit 63501 £0794 21760 s£590 20 85°90 z4'90 92:50 OvF 0 $S5£0
+OOO'sss LIG°9OS LEW ORY OSetyly L99ORE EBSAZE OOSZZ LAiyTOSe ESE HB) «Ose BEL Z91'Z6 fwosy = 000"
+
+000"O-
+
+dorsi
+
+0B" F5-
+
+o02°Ss-
+
+oF" se-
+
+ono" zs-
+
+OGY‘ os-
+
+ooe' gz
+
+O02" 22-
+
+ong" S2-
+
+$$ ie ~ O00" v2-
+O0Y'z2-
+O08’ 02-”
+
+02°61-
+
+009°2h~-
+
+ff 4 00°91
+OOr"o1-
+
+oor zi-
+
+ooz" the
+
+009°6-
+
+—— oo0'9-
+
+att .
+| ih anaehd Saheh ahhh ahaa tt tetas ae Cette ks ooo o02"§-
+
+SU VOCURESEUEY TSU SSE VESTEEEeEssssrseseseeeereresxvenss 000"
+ooy"t
+ote"s
+cou'y
+oor'9
+
+— “}————] 900°8
+
+O09"S
+
+OOz* iL
+
+coe" es
+
+OO” oT
+
+an | et
+
+oF"
+002°61
+o09°02
+00%" 22
+000" 92
+009" Sz
+02°22
+008782
+00y70F
+
++2 * 62 6& 2s .
+
+oor es
+
+000° 0%
+“Eb 202 R265 *LEFSL “byes “eee “9622 “6065 “satd- "GEESE Osy9l- "9ES8b- “ZS961- "SSE0Z- a
+° 22 . . “4s “89 mi. “Od ‘ 6£ “82 "22 “Ol 3
+sah “Eat "eek 231) *2eh “Tae 9 “¥ ‘s ‘f v
+
+“ORE "¥ ‘y
+"BESHEGF “FHZLES “HESHZIS “Z/ES/2Y “ZPFOGPE “Z2I9ROE “OJSEOOE “OSSESOE “ZSHSCSE “RyZZlZy “GreRSOS “ZP0SSES “S4RL9RD ¥
+(G3SM 10 J8NQIIIS MOILITLIG JVOIZGIS) SFIWAY WOS _ZIWIS 107d OILVSIIOVLI GISM “FIdwWAS 3807T0IS
+
+B-48
+

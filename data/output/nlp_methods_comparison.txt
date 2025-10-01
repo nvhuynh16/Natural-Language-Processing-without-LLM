@@ -1,0 +1,96 @@
+NLP METHODS COMPARISON - Pages 11-15
+================================================================================
+
+
+### Extractive-5
+--------------------------------------------------------------------------------
+1. The satellite ephemeris data supplied by DMA became the reference
+standard for radar calibration with the new RPM software.
+2. The BET Method
+
+The Best Estimate of Trajectory (BET) is formed from radar track data
+provided by more than one radar.
+3. The Ephemeris Method
+
+This method requires precise ephemeris data as a reference standard.
+4. The radar track data, satellite ephemeris data, and
+site location information are used as inputs to the RPM software to compare the
+reference (computed) RAE data to the RAE and Rdot radar track data.
+5. The standard for comparison is derived independent of radar data.
+
+
+### Extractive-10
+--------------------------------------------------------------------------------
+1. The comparison is
+accomplished after transforming the ephemeris data into radar coordinates to the
+satellite.
+2. The satellite ephemeris data supplied by DMA became the reference
+standard for radar calibration with the new RPM software.
+3. The BET Method
+
+The Best Estimate of Trajectory (BET) is formed from radar track data
+provided by more than one radar.
+4. Weighting and the radar error model terms to
+be used for each radar can be assigned by the analyst.
+5. The Ephemeris Method
+
+This method requires precise ephemeris data as a reference standard.
+6. The radar track data, satellite ephemeris data, and
+site location information are used as inputs to the RPM software to compare the
+reference (computed) RAE data to the RAE and Rdot radar track data.
+7. It is not necessary to wait for ephemeris data.
+8. This method cannot be expected
+to produce the accuracy obtainable by using satellite ephemeris data.
+9. The Ephemeris Method
+
+The method which makes use of the precise ephemeris data has significant
+advantages.
+10. The standard for comparison is derived independent of radar data.
+
+
+### Keyword
+--------------------------------------------------------------------------------
+1. The satellite ephemeris data supplied by DMA became the reference standard for radar calibration with the new RPM software.
+2. A major benefit of satellite tracking is that it provides a dynamic target traveling at high speed, and at an altitude which makes it possible for several radars to simultaneously track at rates similar to those experienced during ballistic missile or space launch operations.
+3. Weighting and the radar error model terms to be used for each radar can be assigned by the analyst.
+4. measured by ARCS, it became possible, on a routine basis, to measure other errors such as elevation and azimuth bias and dynamic lag not previously observable by aircraft.
+5. The comparison is accomplished after transforming the ephemeris data into radar coordinates to the satellite.
+6. The GEOS-C was used for radar calibration and performance monitoring until 1985 when GEOSAT, which was equipped with Doppler transmitters for accurate orbit determination, was launched.
+
+
+### Topic-Clustering
+--------------------------------------------------------------------------------
+1. Calibration Methods: The BET Method  The Best Estimate of Trajectory (BET) is formed from radar track data provided by...
+2. Systems Used: measured by ARCS, it became possible, on a routine basis, to measure other errors such as elevati...
+3. Error Analysis: Weighting and the radar error model terms to be used for each radar can be assigned by the analyst
+4. Results: The NSWC provided the ephemeris information with the 3- to 5-meter accuracy required for radar ca...
+
+
+### High-Relevance
+--------------------------------------------------------------------------------
+1. In using the satellite for calibration purposes, the RPM software compared radar range, azimuth, elevation (RAE), and range-rate (Rdot) measurements with reference standard measurements to the satellite.
+2. Weighting and the radar error model terms to be used for each radar can be assigned by the analyst.
+3. The NSWC provided the ephemeris information with the 3- to 5-meter accuracy required for radar calibration purposes.
+4. measured by ARCS, it became possible, on a routine basis, to measure other errors such as elevation and azimuth bias and dynamic lag not previously observable by aircraft.
+5. The comparison is accomplished after transforming the ephemeris data into radar coordinates to the satellite.
+6. The BET Method  The Best Estimate of Trajectory (BET) is formed from radar track data provided by more than one radar.
+
+
+QUALITATIVE RATINGS
+================================================================================
+
+Extractive-5: 4.2/5.0
+  Good quality but limited coverage with only 5 points
+
+Extractive-10: 4.6/5.0
+  Comprehensive, well-formed sentences but more verbose
+
+Keyword: 4.2/5.0
+  Targeted, finds key terms but may miss context
+
+Topic-Clustering: 4.2/5.0
+  Good organization but fragments may lack context
+
+High-Relevance: 4.0/5.0
+  Balanced approach, some redundancy possible
+
